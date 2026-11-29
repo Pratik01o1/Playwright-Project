@@ -1,0 +1,966 @@
+- generic [ref=f2e2]:
+  - article [ref=f2e28]:
+    - link [ref=f2e30] [cursor=pointer]:
+      - /url: /
+      - img "logo" [ref=f2e31]
+    - button "Login" [ref=f2e33] [cursor=pointer]
+  - navigation [ref=f2e36]:
+    - list [ref=f2e37]:
+      - listitem [ref=f2e38]:
+        - link "Men" [ref=f2e39] [cursor=pointer]:
+          - /url: /men
+      - listitem [ref=f2e40]:
+        - link "Women" [ref=f2e41] [cursor=pointer]:
+          - /url: /women
+      - listitem [ref=f2e42]:
+        - link "Kids" [ref=f2e43] [cursor=pointer]:
+          - /url: /kids
+      - listitem [ref=f2e44]:
+        - link "Electronic" [ref=f2e45] [cursor=pointer]:
+          - /url: /electronics
+      - listitem [ref=f2e46]:
+        - link "Beauty" [active] [ref=f2e47] [cursor=pointer]:
+          - /url: /beauty_products
+        - complementary [ref=f2e2420]:
+          - list [ref=f2e2422]:
+            - listitem [ref=f2e2423]:
+              - link "Makeup" [ref=f2e2424] [cursor=pointer]:
+                - /url: /beauty_products
+            - listitem [ref=f2e2425]:
+              - link "Lipstick" [ref=f2e2426] [cursor=pointer]:
+                - /url: /sub-category/lipstick
+            - listitem [ref=f2e2427]:
+              - link "Lip Gloss" [ref=f2e2428] [cursor=pointer]:
+                - /url: /sub-category/lip-gloss
+            - listitem [ref=f2e2429]:
+              - link "Lip Liner" [ref=f2e2430] [cursor=pointer]:
+                - /url: /sub-category/lip-liner
+            - listitem [ref=f2e2431]:
+              - link "Mascara" [ref=f2e2432] [cursor=pointer]:
+                - /url: /sub-category/mascara
+            - listitem [ref=f2e2433]:
+              - link "Eyeliner" [ref=f2e2434] [cursor=pointer]:
+                - /url: /sub-category/eyeliner
+            - listitem [ref=f2e2435]:
+              - link "Kajal" [ref=f2e2436] [cursor=pointer]:
+                - /url: /sub-category/kajal
+            - listitem [ref=f2e2437]:
+              - link "Eyeshadow" [ref=f2e2438] [cursor=pointer]:
+                - /url: /sub-category/eyeshadow
+            - listitem [ref=f2e2439]:
+              - link "Foundation" [ref=f2e2440] [cursor=pointer]:
+                - /url: /sub-category/foundation
+            - listitem [ref=f2e2441]:
+              - link "Primer" [ref=f2e2442] [cursor=pointer]:
+                - /url: /sub-category/primer
+            - listitem [ref=f2e2443]:
+              - link "Cream" [ref=f2e2444] [cursor=pointer]:
+                - /url: /sub-category/cream
+            - listitem [ref=f2e2445]:
+              - link "Compact" [ref=f2e2446] [cursor=pointer]:
+                - /url: /sub-category/compact
+            - listitem [ref=f2e2447]:
+              - link "Nail Polish" [ref=f2e2448] [cursor=pointer]:
+                - /url: /sub-category/nail-polish
+  - navigation "breadcrumb" [ref=f2e49]:
+    - list [ref=f2e50]:
+      - listitem [ref=f2e51]:
+        - link "Beauty" [ref=f2e2449] [cursor=pointer]:
+          - /url: /beauty_products
+  - generic [ref=f2e2452]:
+    - generic [ref=f2e2453] [cursor=pointer]:
+      - img "maybelline lipstick" [ref=f2e2455]
+      - generic [ref=f2e2456]:
+        - generic [ref=f2e2457]: "2.9"
+        - generic "2.9 Stars" [ref=f2e2459]
+      - generic [ref=f2e2475]:
+        - generic [ref=f2e2476]:
+          - generic [ref=f2e2477]: maybelline
+          - generic [ref=f2e2478]: maybelline lipstick
+          - paragraph [ref=f2e2480]:
+            - generic [ref=f2e2481]: ₹249
+            - generic [ref=f2e2482]: ₹270
+            - generic [ref=f2e2483]: 8% off
+        - button "add to cart" [ref=f2e2485]
+    - generic [ref=f2e2488] [cursor=pointer]:
+      - img "hair straightener" [ref=f2e2490]
+      - generic [ref=f2e2491]:
+        - generic [ref=f2e2492]: "3.8"
+        - generic "3.8 Stars" [ref=f2e2494]
+      - generic [ref=f2e2510]:
+        - generic [ref=f2e2511]:
+          - generic [ref=f2e2512]: philips
+          - generic [ref=f2e2513]: hair straightener
+          - paragraph [ref=f2e2515]:
+            - generic [ref=f2e2516]: ₹4595
+            - generic [ref=f2e2517]: ₹4595
+            - generic [ref=f2e2518]: 0% off
+        - button "add to cart" [ref=f2e2520]
+    - generic [ref=f2e2523] [cursor=pointer]:
+      - img "cetaphil" [ref=f2e2525]
+      - generic [ref=f2e2526]:
+        - generic [ref=f2e2527]: "3.0"
+        - generic "3 Stars" [ref=f2e2529]
+      - generic [ref=f2e2545]:
+        - generic [ref=f2e2546]:
+          - generic [ref=f2e2547]: cetaphil
+          - generic [ref=f2e2548]: cetaphil
+          - paragraph [ref=f2e2550]:
+            - generic [ref=f2e2551]: ₹446
+            - generic [ref=f2e2552]: ₹495
+            - generic [ref=f2e2553]: 10% off
+        - button "add to cart" [ref=f2e2555]
+    - generic [ref=f2e2558] [cursor=pointer]:
+      - img "GIVA 925" [ref=f2e2560]
+      - generic [ref=f2e2561]:
+        - generic [ref=f2e2562]: "1.7"
+        - generic "1.7 Stars" [ref=f2e2564]
+      - generic [ref=f2e2580]:
+        - generic [ref=f2e2581]:
+          - generic [ref=f2e2582]: giva
+          - generic [ref=f2e2583]: GIVA 925
+          - paragraph [ref=f2e2585]:
+            - generic [ref=f2e2586]: ₹4200
+            - generic [ref=f2e2587]: ₹5000
+            - generic [ref=f2e2588]: 16% off
+        - button "add to cart" [ref=f2e2590]
+    - generic [ref=f2e2593] [cursor=pointer]:
+      - img "Victoria's secret perfume" [ref=f2e2595]
+      - generic [ref=f2e2596]:
+        - generic [ref=f2e2597]: "3.3"
+        - generic "3.3 Stars" [ref=f2e2599]
+      - generic [ref=f2e2615]:
+        - generic [ref=f2e2616]:
+          - generic [ref=f2e2617]: victoria's secret
+          - generic [ref=f2e2618]: Victoria's secret perfume
+          - paragraph [ref=f2e2620]:
+            - generic [ref=f2e2621]: ₹11760
+            - generic [ref=f2e2622]: ₹12000
+            - generic [ref=f2e2623]: 2% off
+        - button "add to cart" [ref=f2e2625]
+    - generic [ref=f2e2628] [cursor=pointer]:
+      - img "Colorbar Sinful Matte Lipcolor, Pink, 3.5 g" [ref=f2e2630]
+      - generic [ref=f2e2631]:
+        - generic [ref=f2e2632]: "3.8"
+        - generic "3.8 Stars" [ref=f2e2634]
+      - generic [ref=f2e2650]:
+        - generic [ref=f2e2651]:
+          - generic [ref=f2e2652]: colorbar
+          - generic [ref=f2e2653]: Colorbar Sinful Matte Lipcolor, Pin...
+          - paragraph [ref=f2e2655]:
+            - generic [ref=f2e2656]: ₹840
+            - generic [ref=f2e2657]: ₹1200
+            - generic [ref=f2e2658]: 30% off
+        - button "add to cart" [ref=f2e2660]
+    - generic [ref=f2e2663] [cursor=pointer]:
+      - img "All-in-one Digestive Care Solution | Long term constipation, digestive problem relief supplement | Improves Gut Health | 100 % Ayurvedic Formula" [ref=f2e2665]
+      - generic [ref=f2e2666]:
+        - generic [ref=f2e2667]: "2.5"
+        - generic "2.5 Stars" [ref=f2e2669]
+      - generic [ref=f2e2685]:
+        - generic [ref=f2e2686]:
+          - generic [ref=f2e2687]: vansaar
+          - generic [ref=f2e2688]: All-in-one Digestive Care Solution ...
+          - paragraph [ref=f2e2690]:
+            - generic [ref=f2e2691]: ₹450
+            - generic [ref=f2e2692]: ₹500
+            - generic [ref=f2e2693]: 10% off
+        - button "add to cart" [ref=f2e2695]
+    - generic [ref=f2e2698] [cursor=pointer]:
+      - img "Nail polish" [ref=f2e2700]
+      - generic [ref=f2e2701]:
+        - generic [ref=f2e2702]: "4.8"
+        - generic "4.8 Stars" [ref=f2e2704]
+        - generic [ref=f2e2720]: Featured
+      - generic [ref=f2e2721]:
+        - generic [ref=f2e2722]:
+          - generic [ref=f2e2723]: lakme
+          - generic [ref=f2e2724]: Nail polish
+          - paragraph [ref=f2e2726]:
+            - generic [ref=f2e2727]: ₹150
+            - generic [ref=f2e2728]: ₹150
+            - generic [ref=f2e2729]: 0% off
+        - button "add to cart" [ref=f2e2731]
+    - generic [ref=f2e2734] [cursor=pointer]:
+      - img "Swiss Beauty Pure Matte Lipstick" [ref=f2e2736]
+      - generic [ref=f2e2737]:
+        - generic [ref=f2e2738]: "2.3"
+        - generic "2.3 Stars" [ref=f2e2740]
+      - generic [ref=f2e2756]:
+        - generic [ref=f2e2757]:
+          - generic [ref=f2e2758]: matte
+          - generic [ref=f2e2759]: Swiss Beauty Pure Matte Lipstick
+          - paragraph [ref=f2e2761]:
+            - generic [ref=f2e2762]: ₹240
+            - generic [ref=f2e2763]: ₹300
+            - generic [ref=f2e2764]: 20% off
+        - button "add to cart" [ref=f2e2766]
+    - generic [ref=f2e2769] [cursor=pointer]:
+      - img "Scrunchies for Women" [ref=f2e2771]
+      - generic [ref=f2e2772]:
+        - generic [ref=f2e2773]: "4.0"
+        - generic "4 Stars" [ref=f2e2775]
+      - generic [ref=f2e2791]:
+        - generic [ref=f2e2792]:
+          - generic [ref=f2e2793]: silvr bear premium
+          - generic [ref=f2e2794]: Scrunchies for Women
+          - paragraph [ref=f2e2796]:
+            - generic [ref=f2e2797]: ₹68
+            - generic [ref=f2e2798]: ₹80
+            - generic [ref=f2e2799]: 15% off
+        - button "add to cart" [ref=f2e2801]
+    - generic [ref=f2e2804] [cursor=pointer]:
+      - img "mamaearth" [ref=f2e2806]
+      - generic [ref=f2e2807]:
+        - generic [ref=f2e2808]: "4.0"
+        - generic "4 Stars" [ref=f2e2810]
+      - generic [ref=f2e2826]:
+        - generic [ref=f2e2827]:
+          - generic [ref=f2e2828]: mamaearth
+          - generic [ref=f2e2829]: mamaearth
+          - paragraph [ref=f2e2831]:
+            - generic [ref=f2e2832]: ₹210
+            - generic [ref=f2e2833]: ₹233
+            - generic [ref=f2e2834]: 10% off
+        - button "add to cart" [ref=f2e2836]
+    - generic [ref=f2e2839] [cursor=pointer]:
+      - img "Maybelline New York Waterproof Mascara, Lengthening & Volumizing Mascara, With Bamboo Extract & Fibres, Lash Sensational Sky High, Very Black, 6ml" [ref=f2e2841]
+      - generic [ref=f2e2842]:
+        - generic [ref=f2e2843]: "4.0"
+        - generic "4 Stars" [ref=f2e2845]
+      - generic [ref=f2e2861]:
+        - generic [ref=f2e2862]:
+          - generic [ref=f2e2863]: maybelline
+          - generic [ref=f2e2864]: Maybelline New York Waterproof Masc...
+          - paragraph [ref=f2e2866]:
+            - generic [ref=f2e2867]: ₹720
+            - generic [ref=f2e2868]: ₹799
+            - generic [ref=f2e2869]: 10% off
+        - button "add to cart" [ref=f2e2871]
+    - generic [ref=f2e2874] [cursor=pointer]:
+      - img "impressio" [ref=f2e2876]
+      - generic [ref=f2e2877]:
+        - generic [ref=f2e2878]: "3.5"
+        - generic "3.5 Stars" [ref=f2e2880]
+      - generic [ref=f2e2896]:
+        - generic [ref=f2e2897]:
+          - generic [ref=f2e2898]: fogg
+          - generic [ref=f2e2899]: impressio
+          - paragraph [ref=f2e2901]:
+            - generic [ref=f2e2902]: ₹293
+            - generic [ref=f2e2903]: ₹650
+            - generic [ref=f2e2904]: 55% off
+        - button "add to cart" [ref=f2e2906]
+    - generic [ref=f2e2909] [cursor=pointer]:
+      - img "Lenovo 15.6\" (39.62cm) Slim Everyday Backpack, Made in India, Compact, Water-resistant, Organized storage:Laptop sleeve,tablet pocket,front workstation,2-side pockets,Padded adjustable shoulder straps" [ref=f2e2911]
+      - generic [ref=f2e2912]:
+        - generic [ref=f2e2913]: "0.0"
+        - generic "0 Stars" [ref=f2e2915]
+      - generic [ref=f2e2931]:
+        - generic [ref=f2e2932]:
+          - generic [ref=f2e2933]: lenovo 15.6
+          - generic [ref=f2e2934]: Lenovo 15.6" (39.62cm) Slim Everyda...
+          - paragraph [ref=f2e2936]:
+            - generic [ref=f2e2937]: ₹350
+            - generic [ref=f2e2938]: ₹499
+            - generic [ref=f2e2939]: 30% off
+        - button "add to cart" [ref=f2e2941]
+    - generic [ref=f2e2944] [cursor=pointer]:
+      - img "Fastrack Limitless FS1 Pro Smart Watch|1.96\" Super AMOLED Arched Display with 410x502 Pixel Resolution|SingleSync BT Calling|NitroFast Charging|110+ Sports Modes|200+ Watchfaces|Upto 7 Days Battery" [ref=f2e2946]
+      - generic [ref=f2e2947]:
+        - generic [ref=f2e2948]: "4.0"
+        - generic "4 Stars" [ref=f2e2950]
+      - generic [ref=f2e2966]:
+        - generic [ref=f2e2967]:
+          - generic [ref=f2e2968]: fastrack
+          - generic [ref=f2e2969]: Fastrack Limitless FS1 Pro Smart Wa...
+          - paragraph [ref=f2e2971]:
+            - generic [ref=f2e2972]: ₹2400
+            - generic [ref=f2e2973]: ₹2999
+            - generic [ref=f2e2974]: 20% off
+        - button "add to cart" [ref=f2e2976]
+    - generic [ref=f2e2979] [cursor=pointer]:
+      - img "24hr" [ref=f2e2981]
+      - generic [ref=f2e2982]:
+        - generic [ref=f2e2983]: "0.0"
+        - generic "0 Stars" [ref=f2e2985]
+      - generic [ref=f2e3001]:
+        - generic [ref=f2e3002]:
+          - generic [ref=f2e3003]: lakmy
+          - generic [ref=f2e3004]: 24hr
+          - paragraph [ref=f2e3006]:
+            - generic [ref=f2e3007]: ₹55
+            - generic [ref=f2e3008]: ₹56
+            - generic [ref=f2e3009]: 3% off
+        - button "add to cart" [ref=f2e3011]
+    - generic [ref=f2e3014] [cursor=pointer]:
+      - img "ATIF Teddy Bear Soft Toy (6 Feet 180 Cm, Cream)" [ref=f2e3016]
+      - generic [ref=f2e3017]:
+        - generic [ref=f2e3018]: "3.5"
+        - generic "3.5 Stars" [ref=f2e3020]
+      - generic [ref=f2e3036]:
+        - generic [ref=f2e3037]:
+          - generic [ref=f2e3038]: atif teddy
+          - generic [ref=f2e3039]: ATIF Teddy Bear Soft Toy (6 Feet 18...
+          - paragraph [ref=f2e3041]:
+            - generic [ref=f2e3042]: ₹1000
+            - generic [ref=f2e3043]: ₹1999
+            - generic [ref=f2e3044]: 50% off
+        - button "add to cart" [ref=f2e3046]
+    - generic [ref=f2e3049] [cursor=pointer]:
+      - img "NOVA 3 in 1 NHS 885/05 Hair Straightener (Black, Gold)" [ref=f2e3051]
+      - generic [ref=f2e3052]:
+        - generic [ref=f2e3053]: "0.0"
+        - generic "0 Stars" [ref=f2e3055]
+      - generic [ref=f2e3071]:
+        - generic [ref=f2e3072]:
+          - generic [ref=f2e3073]: vaga
+          - generic [ref=f2e3074]: NOVA 3 in 1 NHS 885/05 Hair Straigh...
+          - paragraph [ref=f2e3076]:
+            - generic [ref=f2e3077]: ₹3750
+            - generic [ref=f2e3078]: ₹5000
+            - generic [ref=f2e3079]: 25% off
+        - button "add to cart" [ref=f2e3081]
+    - generic [ref=f2e3084] [cursor=pointer]:
+      - img "lakme 9to5 Primer + Matte Powder Foundation Compact Pack of 2 Compact (Honey Dew, 18 g)" [ref=f2e3086]
+      - generic [ref=f2e3087]:
+        - generic [ref=f2e3088]: "0.0"
+        - generic "0 Stars" [ref=f2e3090]
+      - generic [ref=f2e3106]:
+        - generic [ref=f2e3107]:
+          - generic [ref=f2e3108]: lakme 9 to 5
+          - generic [ref=f2e3109]: lakme 9to5 Primer + Matte Powder Fo...
+          - paragraph [ref=f2e3111]:
+            - generic [ref=f2e3112]: ₹320
+            - generic [ref=f2e3113]: ₹499
+            - generic [ref=f2e3114]: 36% off
+        - button "add to cart" [ref=f2e3116]
+    - generic [ref=f2e3119] [cursor=pointer]:
+      - img "SWISS BEAUTY Makeup Oil Free Mattifying Long Lasting Base Primer - 30 ml (Shade-01)" [ref=f2e3121]
+      - generic [ref=f2e3122]:
+        - generic [ref=f2e3123]: "0.0"
+        - generic "0 Stars" [ref=f2e3125]
+      - generic [ref=f2e3141]:
+        - generic [ref=f2e3142]:
+          - generic [ref=f2e3143]: swiss beauty
+          - generic [ref=f2e3144]: SWISS BEAUTY Makeup Oil Free Mattif...
+          - paragraph [ref=f2e3146]:
+            - generic [ref=f2e3147]: ₹350
+            - generic [ref=f2e3148]: ₹700
+            - generic [ref=f2e3149]: 50% off
+        - button "add to cart" [ref=f2e3151]
+    - generic [ref=f2e3154] [cursor=pointer]:
+      - img "Maybelline New York Kajal" [ref=f2e3156]
+      - generic [ref=f2e3157]:
+        - generic [ref=f2e3158]: "0.0"
+        - generic "0 Stars" [ref=f2e3160]
+      - generic [ref=f2e3176]:
+        - generic [ref=f2e3177]:
+          - generic [ref=f2e3178]: maybelline
+          - generic [ref=f2e3179]: Maybelline New York Kajal
+          - paragraph [ref=f2e3181]:
+            - generic [ref=f2e3182]: ₹158
+            - generic [ref=f2e3183]: ₹238
+            - generic [ref=f2e3184]: 34% off
+        - button "add to cart" [ref=f2e3186]
+    - generic [ref=f2e3189] [cursor=pointer]:
+      - img "Santoor Soap" [ref=f2e3191]
+      - generic [ref=f2e3192]:
+        - generic [ref=f2e3193]: "0.0"
+        - generic "0 Stars" [ref=f2e3195]
+      - generic [ref=f2e3211]:
+        - generic [ref=f2e3212]:
+          - generic [ref=f2e3213]: santoor
+          - generic [ref=f2e3214]: Santoor Soap
+          - paragraph [ref=f2e3216]:
+            - generic [ref=f2e3217]: ₹48
+            - generic [ref=f2e3218]: ₹50
+            - generic [ref=f2e3219]: 5% off
+        - button "add to cart" [ref=f2e3221]
+    - generic [ref=f2e3224] [cursor=pointer]:
+      - img "Milton Duo DLX 500" [ref=f2e3226]
+      - generic [ref=f2e3227]:
+        - generic [ref=f2e3228]: "0.0"
+        - generic "0 Stars" [ref=f2e3230]
+      - generic [ref=f2e3246]:
+        - generic [ref=f2e3247]:
+          - generic [ref=f2e3248]: water bottle
+          - generic [ref=f2e3249]: Milton Duo DLX 500
+          - paragraph [ref=f2e3251]:
+            - generic [ref=f2e3252]: ₹680
+            - generic [ref=f2e3253]: ₹850
+            - generic [ref=f2e3254]: 20% off
+        - button "add to cart" [ref=f2e3256]
+    - generic [ref=f2e3259] [cursor=pointer]:
+      - img "rexona" [ref=f2e3261]
+      - generic [ref=f2e3262]:
+        - generic [ref=f2e3263]: "0.0"
+        - generic "0 Stars" [ref=f2e3265]
+      - generic [ref=f2e3281]:
+        - generic [ref=f2e3282]:
+          - generic [ref=f2e3283]: rexona
+          - generic [ref=f2e3284]: rexona
+          - paragraph [ref=f2e3286]:
+            - generic [ref=f2e3287]: ₹30
+            - generic [ref=f2e3288]: ₹50
+            - generic [ref=f2e3289]: 40% off
+        - button "add to cart" [ref=f2e3291]
+    - generic [ref=f2e3294] [cursor=pointer]:
+      - img "sunscreen" [ref=f2e3296]
+      - generic [ref=f2e3297]:
+        - generic [ref=f2e3298]: "4.0"
+        - generic "4 Stars" [ref=f2e3300]
+      - generic [ref=f2e3316]:
+        - generic [ref=f2e3317]:
+          - generic [ref=f2e3318]: minimlaist
+          - generic [ref=f2e3319]: sunscreen
+          - paragraph [ref=f2e3321]:
+            - generic [ref=f2e3322]: ₹495
+            - generic [ref=f2e3323]: ₹500
+            - generic [ref=f2e3324]: 1% off
+        - button "add to cart" [ref=f2e3326]
+    - generic [ref=f2e3329] [cursor=pointer]:
+      - img "lipstick" [ref=f2e3331]
+      - generic [ref=f2e3332]:
+        - generic [ref=f2e3333]: "3.0"
+        - generic "3 Stars" [ref=f2e3335]
+      - generic [ref=f2e3351]:
+        - generic [ref=f2e3352]:
+          - generic [ref=f2e3353]: sugar
+          - generic [ref=f2e3354]: lipstick
+          - paragraph [ref=f2e3356]:
+            - generic [ref=f2e3357]: ₹294
+            - generic [ref=f2e3358]: ₹300
+            - generic [ref=f2e3359]: 2% off
+        - button "add to cart" [ref=f2e3361]
+    - generic [ref=f2e3364] [cursor=pointer]:
+      - img "vega straightener" [ref=f2e3366]
+      - generic [ref=f2e3367]:
+        - generic [ref=f2e3368]: "0.0"
+        - generic "0 Stars" [ref=f2e3370]
+      - generic [ref=f2e3386]:
+        - generic [ref=f2e3387]:
+          - generic [ref=f2e3388]: vega
+          - generic [ref=f2e3389]: vega straightener
+          - paragraph [ref=f2e3391]:
+            - generic [ref=f2e3392]: ₹1500
+            - generic [ref=f2e3393]: ₹2999
+            - generic [ref=f2e3394]: 50% off
+        - button "add to cart" [ref=f2e3396]
+    - generic [ref=f2e3399] [cursor=pointer]:
+      - img "blue heaven kajal" [ref=f2e3401]
+      - generic [ref=f2e3402]:
+        - generic [ref=f2e3403]: "0.0"
+        - generic "0 Stars" [ref=f2e3405]
+      - generic [ref=f2e3421]:
+        - generic [ref=f2e3422]:
+          - generic [ref=f2e3423]: blue heaven
+          - generic [ref=f2e3424]: blue heaven kajal
+          - paragraph [ref=f2e3426]:
+            - generic [ref=f2e3427]: ₹160
+            - generic [ref=f2e3428]: ₹199
+            - generic [ref=f2e3429]: 20% off
+        - button "add to cart" [ref=f2e3431]
+    - generic [ref=f2e3434] [cursor=pointer]:
+      - img "ellie nailpolish" [ref=f2e3436]
+      - generic [ref=f2e3437]:
+        - generic [ref=f2e3438]: "0.0"
+        - generic "0 Stars" [ref=f2e3440]
+      - generic [ref=f2e3456]:
+        - generic [ref=f2e3457]:
+          - generic [ref=f2e3458]: ellie
+          - generic [ref=f2e3459]: ellie nailpolish
+          - paragraph [ref=f2e3461]:
+            - generic [ref=f2e3462]: ₹50
+            - generic [ref=f2e3463]: ₹99
+            - generic [ref=f2e3464]: 50% off
+        - button "add to cart" [ref=f2e3466]
+    - generic [ref=f2e3469] [cursor=pointer]:
+      - img "SUNSCREEN" [ref=f2e3471]
+      - generic [ref=f2e3472]:
+        - generic [ref=f2e3473]: "0.0"
+        - generic "0 Stars" [ref=f2e3475]
+      - generic [ref=f2e3491]:
+        - generic [ref=f2e3492]:
+          - generic [ref=f2e3493]: dot and key
+          - generic [ref=f2e3494]: SUNSCREEN
+          - paragraph [ref=f2e3496]:
+            - generic [ref=f2e3497]: ₹480
+            - generic [ref=f2e3498]: ₹599
+            - generic [ref=f2e3499]: 20% off
+        - button "add to cart" [ref=f2e3501]
+    - generic [ref=f2e3504] [cursor=pointer]:
+      - img "Traditional Design Green Color Free Size Alloy Jhumka Earrings For Women And Girls(Offer Price)" [ref=f2e3506]
+      - generic [ref=f2e3507]:
+        - generic [ref=f2e3508]: "0.0"
+        - generic "0 Stars" [ref=f2e3510]
+      - generic [ref=f2e3526]:
+        - generic [ref=f2e3527]:
+          - generic [ref=f2e3528]: khajana
+          - generic [ref=f2e3529]: Traditional Design Green Color Free...
+          - paragraph [ref=f2e3531]:
+            - generic [ref=f2e3532]: ₹350
+            - generic [ref=f2e3533]: ₹500
+            - generic [ref=f2e3534]: 30% off
+        - button "add to cart" [ref=f2e3536]
+    - generic [ref=f2e3539] [cursor=pointer]:
+      - img "CRAFT LOVE Designer Rhinestone Beaded Silk Thread Bangles Set, Handmade Silk Dori Bangle Set for Women & Girls," [ref=f2e3541]
+      - generic [ref=f2e3542]:
+        - generic [ref=f2e3543]: "0.0"
+        - generic "0 Stars" [ref=f2e3545]
+      - generic [ref=f2e3561]:
+        - generic [ref=f2e3562]:
+          - generic [ref=f2e3563]: kalyan
+          - generic [ref=f2e3564]: CRAFT LOVE Designer Rhinestone Bead...
+          - paragraph [ref=f2e3566]:
+            - generic [ref=f2e3567]: ₹700
+            - generic [ref=f2e3568]: ₹1000
+            - generic [ref=f2e3569]: 30% off
+        - button "add to cart" [ref=f2e3571]
+    - generic [ref=f2e3574] [cursor=pointer]:
+      - img "kesar facewash" [ref=f2e3576]
+      - generic [ref=f2e3577]:
+        - generic [ref=f2e3578]: "0.0"
+        - generic "0 Stars" [ref=f2e3580]
+      - generic [ref=f2e3596]:
+        - generic [ref=f2e3597]:
+          - generic [ref=f2e3598]: himalaya
+          - generic [ref=f2e3599]: kesar facewash
+          - paragraph [ref=f2e3601]:
+            - generic [ref=f2e3602]: ₹90
+            - generic [ref=f2e3603]: ₹180
+            - generic [ref=f2e3604]: 50% off
+        - button "add to cart" [ref=f2e3606]
+    - generic [ref=f2e3609] [cursor=pointer]:
+      - img "lipstick" [ref=f2e3611]
+      - generic [ref=f2e3612]:
+        - generic [ref=f2e3613]: "0.0"
+        - generic "0 Stars" [ref=f2e3615]
+      - generic [ref=f2e3631]:
+        - generic [ref=f2e3632]:
+          - generic [ref=f2e3633]: lakme
+          - generic [ref=f2e3634]: lipstick
+          - paragraph [ref=f2e3636]:
+            - generic [ref=f2e3637]: ₹180
+            - generic [ref=f2e3638]: ₹200
+            - generic [ref=f2e3639]: 10% off
+        - button "add to cart" [ref=f2e3641]
+    - generic [ref=f2e3644] [cursor=pointer]:
+      - img "Maybelline SuperStay Vinyl Ink Liquid Lipstick - Witty" [ref=f2e3646]
+      - generic [ref=f2e3647]:
+        - generic [ref=f2e3648]: "2.0"
+        - generic "2 Stars" [ref=f2e3650]
+      - generic [ref=f2e3666]:
+        - generic [ref=f2e3667]:
+          - generic [ref=f2e3668]: Maybelline
+          - generic [ref=f2e3669]: Maybelline SuperStay Vinyl Ink Liqu...
+          - paragraph [ref=f2e3671]:
+            - generic [ref=f2e3672]: ₹180
+            - generic [ref=f2e3673]: ₹200
+            - generic [ref=f2e3674]: 10% off
+        - button "add to cart" [ref=f2e3676]
+    - generic [ref=f2e3679] [cursor=pointer]:
+      - img "Maybelline SuperStay Vinyl Ink Liquid Lipstick - Witty" [ref=f2e3681]
+      - generic [ref=f2e3682]:
+        - generic [ref=f2e3683]: "0.0"
+        - generic "0 Stars" [ref=f2e3685]
+      - generic [ref=f2e3701]:
+        - generic [ref=f2e3702]:
+          - generic [ref=f2e3703]: Maybelline
+          - generic [ref=f2e3704]: Maybelline SuperStay Vinyl Ink Liqu...
+          - paragraph [ref=f2e3706]:
+            - generic [ref=f2e3707]: ₹180
+            - generic [ref=f2e3708]: ₹200
+            - generic [ref=f2e3709]: 10% off
+        - button "add to cart" [ref=f2e3711]
+    - generic [ref=f2e3714] [cursor=pointer]:
+      - img "Maybelline SuperStay Vinyl Ink Liquid Lipstick - Witty" [ref=f2e3716]
+      - generic [ref=f2e3717]:
+        - generic [ref=f2e3718]: "0.0"
+        - generic "0 Stars" [ref=f2e3720]
+      - generic [ref=f2e3736]:
+        - generic [ref=f2e3737]:
+          - generic [ref=f2e3738]: Maybelline
+          - generic [ref=f2e3739]: Maybelline SuperStay Vinyl Ink Liqu...
+          - paragraph [ref=f2e3741]:
+            - generic [ref=f2e3742]: ₹180
+            - generic [ref=f2e3743]: ₹200
+            - generic [ref=f2e3744]: 10% off
+        - button "add to cart" [ref=f2e3746]
+    - generic [ref=f2e3749] [cursor=pointer]:
+      - img "Nail" [ref=f2e3751]
+      - generic [ref=f2e3752]:
+        - generic [ref=f2e3753]: "0.0"
+        - generic "0 Stars" [ref=f2e3755]
+      - generic [ref=f2e3771]:
+        - generic [ref=f2e3772]:
+          - generic [ref=f2e3773]: nicon
+          - generic [ref=f2e3774]: Nail
+          - paragraph [ref=f2e3776]:
+            - generic [ref=f2e3777]: ₹544
+            - generic [ref=f2e3778]: ₹560
+            - generic [ref=f2e3779]: 3% off
+        - button "add to cart" [ref=f2e3781]
+    - generic [ref=f2e3784] [cursor=pointer]:
+      - img "Rice Face Wash With Rice Water & Niacinamide for Glass Skin - 150 ml" [ref=f2e3786]
+      - generic [ref=f2e3787]:
+        - generic [ref=f2e3788]: "0.0"
+        - generic "0 Stars" [ref=f2e3790]
+      - generic [ref=f2e3806]:
+        - generic [ref=f2e3807]:
+          - generic [ref=f2e3808]: mamaearth
+          - generic [ref=f2e3809]: Rice Face Wash With Rice Water & Ni...
+          - paragraph [ref=f2e3811]:
+            - generic [ref=f2e3812]: ₹200
+            - generic [ref=f2e3813]: ₹399
+            - generic [ref=f2e3814]: 50% off
+        - button "add to cart" [ref=f2e3816]
+    - generic [ref=f2e3819] [cursor=pointer]:
+      - img "Vitamin C Daily Glow Sunscreen with Vitamin C & Turmeric for Sun Protection & Glow - 50 g" [ref=f2e3821]
+      - generic [ref=f2e3822]:
+        - generic [ref=f2e3823]: "0.0"
+        - generic "0 Stars" [ref=f2e3825]
+      - generic [ref=f2e3841]:
+        - generic [ref=f2e3842]:
+          - generic [ref=f2e3843]: mamaearth
+          - generic [ref=f2e3844]: Vitamin C Daily Glow Sunscreen with...
+          - paragraph [ref=f2e3846]:
+            - generic [ref=f2e3847]: ₹280
+            - generic [ref=f2e3848]: ₹349
+            - generic [ref=f2e3849]: 20% off
+        - button "add to cart" [ref=f2e3851]
+    - generic [ref=f2e3854] [cursor=pointer]:
+      - img "Rosemary Anti-Hair Fall Shampoo with Rosemary & Methi Dana for Reducing Hair Loss & Breakage - 250 ml" [ref=f2e3856]
+      - generic [ref=f2e3857]:
+        - generic [ref=f2e3858]: "0.0"
+        - generic "0 Stars" [ref=f2e3860]
+      - generic [ref=f2e3876]:
+        - generic [ref=f2e3877]:
+          - generic [ref=f2e3878]: mamaearth
+          - generic [ref=f2e3879]: Rosemary Anti-Hair Fall Shampoo wit...
+          - paragraph [ref=f2e3881]:
+            - generic [ref=f2e3882]: ₹175
+            - generic [ref=f2e3883]: ₹349
+            - generic [ref=f2e3884]: 50% off
+        - button "add to cart" [ref=f2e3886]
+    - generic [ref=f2e3889] [cursor=pointer]:
+      - img "Creamy Matte Long Stay Lipstick with Murumuru Butter and Vitamin E - 4.2g | Cranberry Crush" [ref=f2e3891]
+      - generic [ref=f2e3892]:
+        - generic [ref=f2e3893]: "0.0"
+        - generic "0 Stars" [ref=f2e3895]
+      - generic [ref=f2e3911]:
+        - generic [ref=f2e3912]:
+          - generic [ref=f2e3913]: mamaearth
+          - generic [ref=f2e3914]: Creamy Matte Long Stay Lipstick wit...
+          - paragraph [ref=f2e3916]:
+            - generic [ref=f2e3917]: ₹280
+            - generic [ref=f2e3918]: ₹399
+            - generic [ref=f2e3919]: 30% off
+        - button "add to cart" [ref=f2e3921]
+    - generic [ref=f2e3924] [cursor=pointer]:
+      - img "LAKMÉ Cushion Matte Lipstick, Purple Diamond, 4.5g" [ref=f2e3926]
+      - generic [ref=f2e3927]:
+        - generic [ref=f2e3928]: "0.0"
+        - generic "0 Stars" [ref=f2e3930]
+      - generic [ref=f2e3946]:
+        - generic [ref=f2e3947]:
+          - generic [ref=f2e3948]: lakme
+          - generic [ref=f2e3949]: LAKMÉ Cushion Matte Lipstick, Purpl...
+          - paragraph [ref=f2e3951]:
+            - generic [ref=f2e3952]: ₹223
+            - generic [ref=f2e3953]: ₹225
+            - generic [ref=f2e3954]: 1% off
+        - button "add to cart" [ref=f2e3956]
+    - generic [ref=f2e3959] [cursor=pointer]:
+      - img "Mamaearth Rice Face Wash With Rice Water & Niacinamide for Glass Skin | For Hydrated & Even skin Tone | Korean skin Care | All skin Types | For Men & Women | 100 ml" [ref=f2e3961]
+      - generic [ref=f2e3962]:
+        - generic [ref=f2e3963]: "0.0"
+        - generic "0 Stars" [ref=f2e3965]
+      - generic [ref=f2e3981]:
+        - generic [ref=f2e3982]:
+          - generic [ref=f2e3983]: mamaearth
+          - generic [ref=f2e3984]: Mamaearth Rice Face Wash With Rice ...
+          - paragraph [ref=f2e3986]:
+            - generic [ref=f2e3987]: ₹212
+            - generic [ref=f2e3988]: ₹214
+            - generic [ref=f2e3989]: 1% off
+        - button "add to cart" [ref=f2e3991]
+    - generic [ref=f2e3994] [cursor=pointer]:
+      - img "DeBelle metallic nail polish combo Gift set of 6- French Cheer - Chrome silver, Chrome gold, Chrome wine, Chrome glaze, Aqua frenzy, Rustique gold/Polaris, 48 ml(8 ml each)" [ref=f2e3996]
+      - generic [ref=f2e3997]:
+        - generic [ref=f2e3998]: "0.0"
+        - generic "0 Stars" [ref=f2e4000]
+      - generic [ref=f2e4016]:
+        - generic [ref=f2e4017]:
+          - generic [ref=f2e4018]: debelle metallic
+          - generic [ref=f2e4019]: DeBelle metallic nail polish combo ...
+          - paragraph [ref=f2e4021]:
+            - generic [ref=f2e4022]: ₹999
+            - generic [ref=f2e4023]: ₹999
+            - generic [ref=f2e4024]: 0% off
+        - button "add to cart" [ref=f2e4026]
+    - generic [ref=f2e4029] [cursor=pointer]:
+      - img "Olay 7in1 Ultra-light Gel Moisturizer | Niacinamide, Vitamin C, Collagen Peptides | Fights 7 Issues for Smooth & Glowing Skin | Normal to Oily Skin | Dermatologically Tested | Non Comedogenic | 50g" [ref=f2e4031]
+      - generic [ref=f2e4032]:
+        - generic [ref=f2e4033]: "0.0"
+        - generic "0 Stars" [ref=f2e4035]
+      - generic [ref=f2e4051]:
+        - generic [ref=f2e4052]:
+          - generic [ref=f2e4053]: olay
+          - generic [ref=f2e4054]: Olay 7in1 Ultra-light Gel Moisturiz...
+          - paragraph [ref=f2e4056]:
+            - generic [ref=f2e4057]: ₹599
+            - generic [ref=f2e4058]: ₹599
+            - generic [ref=f2e4059]: 0% off
+        - button "add to cart" [ref=f2e4061]
+    - generic [ref=f2e4064] [cursor=pointer]:
+      - img "POND's Natural Glow Face Matte Powder For Normal Skin, Bb Glow - 30G, Pink" [ref=f2e4066]
+      - generic [ref=f2e4067]:
+        - generic [ref=f2e4068]: "0.0"
+        - generic "0 Stars" [ref=f2e4070]
+      - generic [ref=f2e4086]:
+        - generic [ref=f2e4087]:
+          - generic [ref=f2e4088]: pond's
+          - generic [ref=f2e4089]: POND's Natural Glow Face Matte Powd...
+          - paragraph [ref=f2e4091]:
+            - generic [ref=f2e4092]: ₹399
+            - generic [ref=f2e4093]: ₹399
+            - generic [ref=f2e4094]: 0% off
+        - button "add to cart" [ref=f2e4096]
+    - generic [ref=f2e4099] [cursor=pointer]:
+      - img "Charlotte Tilbury K.I.S.S.I.N.G. Fallen From The Lipstick Tree - Nude Kate" [ref=f2e4101]
+      - generic [ref=f2e4102]:
+        - generic [ref=f2e4103]: "0.0"
+        - generic "0 Stars" [ref=f2e4105]
+      - generic [ref=f2e4121]:
+        - generic [ref=f2e4122]:
+          - generic [ref=f2e4123]: charlotte tilbury
+          - generic [ref=f2e4124]: Charlotte Tilbury K.I.S.S.I.N.G. Fa...
+          - paragraph [ref=f2e4126]:
+            - generic [ref=f2e4127]: ₹4352
+            - generic [ref=f2e4128]: ₹4835
+            - generic [ref=f2e4129]: 10% off
+        - button "add to cart" [ref=f2e4131]
+    - generic [ref=f2e4134] [cursor=pointer]:
+      - img "KazarMax Girls Black Mary Jane Ballerina Sporty|Uniform|School Shoe" [ref=f2e4136]
+      - generic [ref=f2e4137]:
+        - generic [ref=f2e4138]: "0.0"
+        - generic "0 Stars" [ref=f2e4140]
+      - generic [ref=f2e4156]:
+        - generic [ref=f2e4157]:
+          - generic [ref=f2e4158]: kazarmax
+          - generic [ref=f2e4159]: KazarMax Girls Black Mary Jane Ball...
+          - paragraph [ref=f2e4161]:
+            - generic [ref=f2e4162]: ₹900
+            - generic [ref=f2e4163]: ₹1000
+            - generic [ref=f2e4164]: 10% off
+        - button "add to cart" [ref=f2e4166]
+    - generic [ref=f2e4169] [cursor=pointer]:
+      - img "beauty" [ref=f2e4171]
+      - generic [ref=f2e4172]:
+        - generic [ref=f2e4173]: "0.0"
+        - generic "0 Stars" [ref=f2e4175]
+      - generic [ref=f2e4191]:
+        - generic [ref=f2e4192]:
+          - generic [ref=f2e4193]: lakme
+          - generic [ref=f2e4194]: beauty
+          - paragraph [ref=f2e4196]:
+            - generic [ref=f2e4197]: ₹26400
+            - generic [ref=f2e4198]: ₹30000
+            - generic [ref=f2e4199]: 12% off
+        - button "add to cart" [ref=f2e4201]
+    - generic [ref=f2e4204] [cursor=pointer]:
+      - img "C4CRAFTS Premium Family Wooden Wall Key Holder, Key Hanger for Living Room Wood Key Holder (6 Hooks, Multicolor)" [ref=f2e4206]
+      - generic [ref=f2e4207]:
+        - generic [ref=f2e4208]: "0.0"
+        - generic "0 Stars" [ref=f2e4210]
+      - generic [ref=f2e4226]:
+        - generic [ref=f2e4227]:
+          - generic [ref=f2e4228]: c4crafts
+          - generic [ref=f2e4229]: C4CRAFTS Premium Family Wooden Wall...
+          - paragraph [ref=f2e4231]:
+            - generic [ref=f2e4232]: ₹72
+            - generic [ref=f2e4233]: ₹90
+            - generic [ref=f2e4234]: 20% off
+        - button "add to cart" [ref=f2e4236]
+    - generic [ref=f2e4239] [cursor=pointer]:
+      - img "Lakme Cushion Matte" [ref=f2e4241]
+      - generic [ref=f2e4242]:
+        - generic [ref=f2e4243]: "0.0"
+        - generic "0 Stars" [ref=f2e4245]
+      - generic [ref=f2e4261]:
+        - generic [ref=f2e4262]:
+          - generic [ref=f2e4263]: lakme
+          - generic [ref=f2e4264]: Lakme Cushion Matte
+          - paragraph [ref=f2e4266]:
+            - generic [ref=f2e4267]: ₹256
+            - generic [ref=f2e4268]: ₹320
+            - generic [ref=f2e4269]: 20% off
+        - button "add to cart" [ref=f2e4271]
+    - generic [ref=f2e4274] [cursor=pointer]:
+      - img "lehenga" [ref=f2e4276]
+      - generic [ref=f2e4277]:
+        - generic [ref=f2e4278]: "0.0"
+        - generic "0 Stars" [ref=f2e4280]
+      - generic [ref=f2e4296]:
+        - generic [ref=f2e4297]:
+          - generic [ref=f2e4298]: livis
+          - generic [ref=f2e4299]: lehenga
+          - paragraph [ref=f2e4301]:
+            - generic [ref=f2e4302]: ₹450
+            - generic [ref=f2e4303]: ₹500
+            - generic [ref=f2e4304]: 10% off
+        - button "add to cart" [ref=f2e4306]
+    - generic [ref=f2e4309] [cursor=pointer]:
+      - img "lipstick" [ref=f2e4311]
+      - generic [ref=f2e4312]:
+        - generic [ref=f2e4313]: "0.0"
+        - generic "0 Stars" [ref=f2e4315]
+      - generic [ref=f2e4331]:
+        - generic [ref=f2e4332]:
+          - generic [ref=f2e4333]: lakme
+          - generic [ref=f2e4334]: lipstick
+          - paragraph [ref=f2e4336]:
+            - generic [ref=f2e4337]: ₹238
+            - generic [ref=f2e4338]: ₹250
+            - generic [ref=f2e4339]: 5% off
+        - button "add to cart" [ref=f2e4341]
+    - generic [ref=f2e4344] [cursor=pointer]:
+      - img "best product" [ref=f2e4346]
+      - generic [ref=f2e4347]:
+        - generic [ref=f2e4348]: "5.0"
+        - generic "5 Stars" [ref=f2e4350]
+        - generic [ref=f2e4366]: Featured
+      - generic [ref=f2e4367]:
+        - generic [ref=f2e4368]:
+          - generic [ref=f2e4369]: nyka
+          - generic [ref=f2e4370]: best product
+          - paragraph [ref=f2e4372]:
+            - generic [ref=f2e4373]: ₹495
+            - generic [ref=f2e4374]: ₹500
+            - generic [ref=f2e4375]: 1% off
+        - button "add to cart" [ref=f2e4377]
+    - generic [ref=f2e4380] [cursor=pointer]:
+      - img "https://d2c19qi5k80hlb.cloudfront.net/wp-content/uploads/2026/11/21001027/df-did-amazon-laura-geller-modern-classic-waterproof-lip-liner-" [ref=f2e4382]
+      - generic [ref=f2e4383]:
+        - generic [ref=f2e4384]: "0.0"
+        - generic "0 Stars" [ref=f2e4386]
+      - generic [ref=f2e4402]:
+        - generic [ref=f2e4403]:
+          - generic [ref=f2e4404]: matte
+          - generic [ref=f2e4405]: https://d2c19qi5k80hlb.cloudfront.n...
+          - paragraph [ref=f2e4407]:
+            - generic [ref=f2e4408]: ₹713
+            - generic [ref=f2e4409]: ₹750
+            - generic [ref=f2e4410]: 5% off
+        - button "add to cart" [ref=f2e4412]
+    - generic [ref=f2e4415] [cursor=pointer]:
+      - img "Dowet Women Pink Hand-held Bag" [ref=f2e4417]
+      - generic [ref=f2e4418]:
+        - generic [ref=f2e4419]: "0.0"
+        - generic "0 Stars" [ref=f2e4421]
+      - generic [ref=f2e4437]:
+        - generic [ref=f2e4438]:
+          - generic [ref=f2e4439]: flipkart
+          - generic [ref=f2e4440]: Dowet Women Pink Hand-held Bag
+          - paragraph [ref=f2e4442]:
+            - generic [ref=f2e4443]: ₹294
+            - generic [ref=f2e4444]: ₹299
+            - generic [ref=f2e4445]: 2% off
+        - button "add to cart" [ref=f2e4447]
+    - generic [ref=f2e4450] [cursor=pointer]:
+      - img "nail polish" [ref=f2e4452]
+      - generic [ref=f2e4453]:
+        - generic [ref=f2e4454]: "0.0"
+        - generic "0 Stars" [ref=f2e4456]
+      - generic [ref=f2e4472]:
+        - generic [ref=f2e4473]:
+          - generic [ref=f2e4474]: k10
+          - generic [ref=f2e4475]: nail polish
+          - paragraph [ref=f2e4477]:
+            - generic [ref=f2e4478]: ₹90
+            - generic [ref=f2e4479]: ₹100
+            - generic [ref=f2e4480]: 10% off
+        - button "add to cart" [ref=f2e4482]
+  - article [ref=f2e2089]:
+    - generic [ref=f2e2090]:
+      - generic [ref=f2e2091]:
+        - generic [ref=f2e2092]:
+          - heading "about" [level=1] [ref=f2e2093]
+          - link "contact us" [ref=f2e2094] [cursor=pointer]:
+            - /url: /
+          - link "about us" [ref=f2e2095] [cursor=pointer]:
+            - /url: /
+          - link "careers" [ref=f2e2096] [cursor=pointer]:
+            - /url: /
+          - link "ShoppersStack stories" [ref=f2e2097] [cursor=pointer]:
+            - /url: /
+          - link "press" [ref=f2e2098] [cursor=pointer]:
+            - /url: /
+          - link "ShoppersStack wholesale" [ref=f2e2099] [cursor=pointer]:
+            - /url: /
+          - link "corporate information" [ref=f2e2100] [cursor=pointer]:
+            - /url: /
+        - generic [ref=f2e2101]:
+          - heading "help" [level=1] [ref=f2e2102]
+          - link "payments" [ref=f2e2103] [cursor=pointer]:
+            - /url: /
+          - link "shipping" [ref=f2e2104] [cursor=pointer]:
+            - /url: /
+          - link "cancellation & returns" [ref=f2e2105] [cursor=pointer]:
+            - /url: /
+          - link "FAQ" [ref=f2e2106] [cursor=pointer]:
+            - /url: /
+          - link "report infringement" [ref=f2e2107] [cursor=pointer]:
+            - /url: /
+          - link "Swagger documentation" [ref=f2e2108] [cursor=pointer]:
+            - /url: https://www.shoppersstack.com/shopping/swagger-ui.html#
+          - link "Requirement documentation" [ref=f2e2109] [cursor=pointer]:
+            - /url: /requirement-document
+        - generic [ref=f2e2110]:
+          - heading "policy" [level=1] [ref=f2e2111]
+          - link "return policy" [ref=f2e2112] [cursor=pointer]:
+            - /url: /
+          - link "terms of use" [ref=f2e2113] [cursor=pointer]:
+            - /url: /
+          - link "security" [ref=f2e2114] [cursor=pointer]:
+            - /url: /
+          - link "privacy" [ref=f2e2115] [cursor=pointer]:
+            - /url: /
+          - link "sitemap" [ref=f2e2116] [cursor=pointer]:
+            - /url: /
+          - link "EPR compliance" [ref=f2e2117] [cursor=pointer]:
+            - /url: /
+        - generic [ref=f2e2118]:
+          - heading "social" [level=1] [ref=f2e2119]
+          - link "facebook" [ref=f2e2120] [cursor=pointer]:
+            - /url: /
+          - link "twitter" [ref=f2e2121] [cursor=pointer]:
+            - /url: /
+          - link "youTube" [ref=f2e2122] [cursor=pointer]:
+            - /url: /
+      - generic [ref=f2e2123]:
+        - generic [ref=f2e2124]:
+          - heading "mail us:" [level=1] [ref=f2e2125]
+          - generic [ref=f2e2126]: shoppersstack@yahoo.in
+        - generic [ref=f2e2127]:
+          - heading "registered office address:" [level=1] [ref=f2e2128]
+          - generic [ref=f2e2129]: ShoppersStack private limited, gopalan coworks, kathreguppe, banashankari 3rd stage, bangalore, 560029, karnataka, india
+    - generic [ref=f2e2130]:
+      - generic [ref=f2e2131]:
+        - paragraph [ref=f2e2136]:
+          - link "Create Admin Account" [ref=f2e2137] [cursor=pointer]:
+            - /url: /admin-signup
+        - link "Advertise" [ref=f2e2141] [cursor=pointer]:
+          - /url: /advertisement
+        - link "Voucher" [ref=f2e2145] [cursor=pointer]:
+          - /url: https://voucher.shoppersstack.com
+        - link "Help Center" [ref=f2e2149] [cursor=pointer]:
+          - /url: /help
+        - link "Create Shopper/ Merchant" [ref=f2e2154] [cursor=pointer]:
+          - /url: /urlhelper
+      - generic [ref=f2e2155]:
+        - link [ref=f2e2156] [cursor=pointer]:
+          - /url: /
+          - img "logo" [ref=f2e2157]
+        - generic [ref=f2e2158]: © 2007-2022 ShoppersStack.com

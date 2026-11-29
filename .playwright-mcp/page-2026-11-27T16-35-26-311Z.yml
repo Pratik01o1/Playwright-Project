@@ -1,0 +1,702 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "CCI Academy — Career Catalyst Institute" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e7]:
+          - generic [ref=e8]: CCI Academy
+          - generic [ref=e9]: Career Catalyst Institute
+      - navigation "Primary" [ref=e10]:
+        - button "Programmes" [ref=e12] [cursor=pointer]
+        - button "Campus" [ref=e16] [cursor=pointer]
+        - link "Assessment" [ref=e19] [cursor=pointer]:
+          - /url: /#assessment
+        - link "Learning" [ref=e20] [cursor=pointer]:
+          - /url: /#learn
+        - link "Labs" [ref=e21] [cursor=pointer]:
+          - /url: /#labs
+        - link "Career" [ref=e22] [cursor=pointer]:
+          - /url: /#career
+        - link "Contact" [ref=e23] [cursor=pointer]:
+          - /url: /#contact
+      - generic [ref=e24]:
+        - button "Dark mode" [ref=e25] [cursor=pointer]
+        - link "Sign in" [ref=e28] [cursor=pointer]:
+          - /url: /login
+        - link "Enrol now" [ref=e29] [cursor=pointer]:
+          - /url: /signup
+  - main [ref=e30]:
+    - generic [ref=e36]:
+      - generic [ref=e37]:
+        - generic [ref=e39]:
+          - paragraph [ref=e40]: Career Catalyst Institute
+          - paragraph [ref=e41]: Learn · Grow · Get Placed
+        - heading "CCI Academy" [level=1] [ref=e42]
+        - paragraph [ref=e43]: The full campus LMS for Software Testing, Web Development, Python and AI — assessments, courses, labs, certificates, resume and placements in one login.
+        - generic [ref=e44]:
+          - link "Create student account" [ref=e45] [cursor=pointer]:
+            - /url: /signup
+          - link "Student / faculty sign in" [ref=e48] [cursor=pointer]:
+            - /url: /login
+        - paragraph [ref=e50]: Assess skills → study roadmap
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - generic [ref=e53]:
+            - generic [ref=e54]:
+              - paragraph [ref=e55]: Campus preview
+              - paragraph [ref=e56]: Student dashboard
+            - generic [ref=e57]: Live LMS
+          - generic [ref=e59]:
+            - generic [ref=e61]:
+              - generic [ref=e62]: Course progress
+              - generic [ref=e63]: 78%
+            - generic [ref=e67]:
+              - generic [ref=e68]: Lab XP this week
+              - generic [ref=e69]: 62%
+            - generic [ref=e73]:
+              - generic [ref=e74]: Assessment score
+              - generic [ref=e75]: 84%
+          - generic [ref=e78]:
+            - paragraph [ref=e83]: Learn
+            - paragraph [ref=e89]: Labs
+            - paragraph [ref=e94]: Jobs
+        - generic: +120 XP
+        - generic: Certificate ready
+    - generic [ref=e96]:
+      - generic [ref=e97]:
+        - text: Skill assessment
+        - generic [ref=e98]: ●
+      - generic [ref=e99]:
+        - text: Learning roadmap
+        - generic [ref=e100]: ●
+      - generic [ref=e101]:
+        - text: Courses & lessons
+        - generic [ref=e102]: ●
+      - generic [ref=e103]:
+        - text: Practice labs
+        - generic [ref=e104]: ●
+      - generic [ref=e105]:
+        - text: Certificates
+        - generic [ref=e106]: ●
+      - generic [ref=e107]:
+        - text: Resume builder
+        - generic [ref=e108]: ●
+      - generic [ref=e109]:
+        - text: Job board
+        - generic [ref=e110]: ●
+      - generic [ref=e111]:
+        - text: Internship letters
+        - generic [ref=e112]: ●
+      - generic [ref=e113]:
+        - text: Faculty CMS
+        - generic [ref=e114]: ●
+      - generic [ref=e115]:
+        - text: Student dashboard
+        - generic [ref=e116]: ●
+      - generic [ref=e117]:
+        - text: Skill assessment
+        - generic [ref=e118]: ●
+      - generic [ref=e119]:
+        - text: Learning roadmap
+        - generic [ref=e120]: ●
+      - generic [ref=e121]:
+        - text: Courses & lessons
+        - generic [ref=e122]: ●
+      - generic [ref=e123]:
+        - text: Practice labs
+        - generic [ref=e124]: ●
+      - generic [ref=e125]:
+        - text: Certificates
+        - generic [ref=e126]: ●
+      - generic [ref=e127]:
+        - text: Resume builder
+        - generic [ref=e128]: ●
+      - generic [ref=e129]:
+        - text: Job board
+        - generic [ref=e130]: ●
+      - generic [ref=e131]:
+        - text: Internship letters
+        - generic [ref=e132]: ●
+      - generic [ref=e133]:
+        - text: Faculty CMS
+        - generic [ref=e134]: ●
+      - generic [ref=e135]:
+        - text: Student dashboard
+        - generic [ref=e136]: ●
+    - generic [ref=e138]:
+      - generic [ref=e139]:
+        - text: Software Testing
+        - generic [ref=e140]: ◆
+      - generic [ref=e141]:
+        - text: Web Development
+        - generic [ref=e142]: ◆
+      - generic [ref=e143]:
+        - text: Python Programming
+        - generic [ref=e144]: ◆
+      - generic [ref=e145]:
+        - text: AI Engineering
+        - generic [ref=e146]: ◆
+      - generic [ref=e147]:
+        - text: Flashcards
+        - generic [ref=e148]: ◆
+      - generic [ref=e149]:
+        - text: Writing labs
+        - generic [ref=e150]: ◆
+      - generic [ref=e151]:
+        - text: XP & streaks
+        - generic [ref=e152]: ◆
+      - generic [ref=e153]:
+        - text: Skill reports
+        - generic [ref=e154]: ◆
+      - generic [ref=e155]:
+        - text: Offer letters
+        - generic [ref=e156]: ◆
+      - generic [ref=e157]:
+        - text: Batch credentials
+        - generic [ref=e158]: ◆
+      - generic [ref=e159]:
+        - text: Software Testing
+        - generic [ref=e160]: ◆
+      - generic [ref=e161]:
+        - text: Web Development
+        - generic [ref=e162]: ◆
+      - generic [ref=e163]:
+        - text: Python Programming
+        - generic [ref=e164]: ◆
+      - generic [ref=e165]:
+        - text: AI Engineering
+        - generic [ref=e166]: ◆
+      - generic [ref=e167]:
+        - text: Flashcards
+        - generic [ref=e168]: ◆
+      - generic [ref=e169]:
+        - text: Writing labs
+        - generic [ref=e170]: ◆
+      - generic [ref=e171]:
+        - text: XP & streaks
+        - generic [ref=e172]: ◆
+      - generic [ref=e173]:
+        - text: Skill reports
+        - generic [ref=e174]: ◆
+      - generic [ref=e175]:
+        - text: Offer letters
+        - generic [ref=e176]: ◆
+      - generic [ref=e177]:
+        - text: Batch credentials
+        - generic [ref=e178]: ◆
+    - generic [ref=e180]:
+      - generic [ref=e181]:
+        - paragraph [ref=e182]: "0"
+        - paragraph [ref=e183]: Career programmes
+      - generic [ref=e184]:
+        - paragraph [ref=e185]: "0"
+        - paragraph [ref=e186]: Campus surfaces
+      - generic [ref=e187]:
+        - paragraph [ref=e188]: 0+
+        - paragraph [ref=e189]: Lesson activity types
+      - generic [ref=e190]:
+        - paragraph [ref=e191]: "0"
+        - paragraph [ref=e192]: Login for students & faculty
+    - generic [ref=e194]:
+      - generic [ref=e195]:
+        - paragraph [ref=e196]: Programmes
+        - heading "Four equal career tracks inside one academy" [level=2] [ref=e197]
+        - paragraph [ref=e198]: Faculty publish separate curriculum for each programme. Students keep one account, one dashboard, and can switch focus without losing progress on other tracks.
+      - generic [ref=e199]:
+        - button "Software Testing" [ref=e200] [cursor=pointer]
+        - button "Web Development" [ref=e201] [cursor=pointer]
+        - button "Python Programming" [ref=e202] [cursor=pointer]
+        - button "AI Engineering" [ref=e203] [cursor=pointer]
+      - generic [ref=e205]:
+        - generic [ref=e206]:
+          - heading [level=3] [ref=e208]:
+            - link "Software Testing" [ref=e209] [cursor=pointer]:
+              - /url: /software-testing-course
+          - paragraph [ref=e210]: Software Test Engineer
+          - paragraph [ref=e211]: Build a tester mindset with SDLC, STLC, test design techniques, defect lifecycle, SQL, API checks and Agile ceremonies used in product and service companies.
+          - paragraph [ref=e212]: What you study
+          - list [ref=e213]:
+            - listitem [ref=e214]: SDLC & STLC
+            - listitem [ref=e215]: Test case design
+            - listitem [ref=e216]: BVA & equivalence partitioning
+            - listitem [ref=e217]: Bug reporting
+            - listitem [ref=e218]: SQL for testers
+            - listitem [ref=e219]: API testing basics
+            - listitem [ref=e220]: Agile / Jira workflows
+            - listitem [ref=e221]: Interview prep
+          - paragraph [ref=e222]: Sample module arc
+          - list [ref=e223]:
+            - listitem [ref=e224]:
+              - generic [ref=e225]: "1"
+              - text: Foundations of QA
+            - listitem [ref=e226]:
+              - generic [ref=e227]: "2"
+              - text: Test design & documentation
+            - listitem [ref=e228]:
+              - generic [ref=e229]: "3"
+              - text: SQL & API for testers
+            - listitem [ref=e230]:
+              - generic [ref=e231]: "4"
+              - text: Agile QA & interviews
+        - generic [ref=e232]:
+          - paragraph [ref=e233]: Outcomes on campus
+          - list [ref=e234]:
+            - listitem [ref=e235]: Writing labs inside lessons
+            - listitem [ref=e237]: Skill assessment categories
+            - listitem [ref=e239]: Placement-ready tester profile
+          - paragraph [ref=e246]: Assess → roadmap → certify
+          - link "View the Software Testing course" [ref=e247] [cursor=pointer]:
+            - /url: /software-testing-course
+    - generic [ref=e251]:
+      - generic [ref=e252]:
+        - paragraph [ref=e253]: Campus map
+        - heading "Every surface inside the CCI LMS" [level=2] [ref=e254]
+        - paragraph [ref=e255]: From first login to placement desk — this is the full product map students and faculty actually use.
+      - generic [ref=e257]:
+        - article [ref=e258]:
+          - generic [ref=e259]: /dashboard
+          - heading "Student dashboard" [level=3] [ref=e266]
+          - paragraph [ref=e267]: Continue learning, lab XP, placement shortcuts and programme progress in one home screen.
+        - article [ref=e268]:
+          - generic [ref=e269]: /profile
+          - heading "Learner profile" [level=3] [ref=e276]
+          - paragraph [ref=e277]: Education, experience, target package, primary programme and skills inventory used by resume and placements.
+        - article [ref=e278]:
+          - generic [ref=e279]: /assessment
+          - heading "Assessment hub" [level=3] [ref=e285]
+          - paragraph [ref=e286]: Category tests per programme, attempt limits, timed quizzes and deep skill reports.
+        - article [ref=e287]:
+          - generic [ref=e288]: /roadmap
+          - heading "Learning roadmap" [level=3] [ref=e293]
+          - paragraph [ref=e294]: Modules reordered around weak areas after your latest assessment so study time is not wasted.
+        - article [ref=e295]:
+          - generic [ref=e296]: /learn
+          - heading "Courses & lessons" [level=3] [ref=e301]
+          - paragraph [ref=e302]: Module catalogue with notes, multi-part reading, quizzes, assignments, flashcards and writing labs.
+        - article [ref=e303]:
+          - generic [ref=e304]: /labs
+          - heading "Practice labs" [level=3] [ref=e310]
+          - paragraph [ref=e311]: Browser Python labs today with XP, stars, streaks and level — more tracks as faculty publish.
+        - article [ref=e312]:
+          - generic [ref=e313]: /placements
+          - heading "Placement desk" [level=3] [ref=e318]
+          - paragraph [ref=e319]: Live roles, filters, Applied / Interested tracking, notes and internship offer-letter requests.
+        - article [ref=e320]:
+          - generic [ref=e321]: /resume
+          - heading "Resume builder" [level=3] [ref=e329]
+          - paragraph [ref=e330]: Auto-fill from profile and skills, edit headline and summary, download a CCI-branded PDF.
+        - article [ref=e331]:
+          - generic [ref=e332]: /certificates
+          - heading "Certificates vault" [level=3] [ref=e337]
+          - paragraph [ref=e338]: Download every module and track certificate issued to your account.
+        - article [ref=e339]:
+          - generic [ref=e340]: /settings
+          - heading "Sessions & security" [level=3] [ref=e345]
+          - paragraph [ref=e346]: Review active devices, revoke sessions and keep your campus login secure.
+        - article [ref=e347]:
+          - generic [ref=e348]: /admin/dashboard
+          - heading "Faculty admin" [level=3] [ref=e354]
+          - paragraph [ref=e355]: Students, CMS, assessments, placements, certificates and mailbox — one operations console.
+        - article [ref=e356]:
+          - generic [ref=e357]: /mentor
+          - heading "Coming on campus" [level=3] [ref=e364]
+          - paragraph [ref=e365]: AI Mentor, Interview Prep and Community Hub are staged next inside the same product.
+    - generic [ref=e367]:
+      - generic [ref=e368]:
+        - paragraph [ref=e369]: Skill assessment
+        - heading "Category tests that drive your roadmap" [level=2] [ref=e370]
+        - paragraph [ref=e371]: Assessment is not a one-off quiz. It is the engine that levels you, sequences study and informs resume and placement readiness.
+      - generic [ref=e372]:
+        - generic [ref=e374]:
+          - paragraph [ref=e375]: Sample report bars
+          - generic [ref=e376]:
+            - generic [ref=e378]:
+              - generic [ref=e379]: Foundations
+              - generic [ref=e380]: 92%
+            - generic [ref=e384]:
+              - generic [ref=e385]: Practical tools
+              - generic [ref=e386]: 74%
+            - generic [ref=e390]:
+              - generic [ref=e391]: Problem solving
+              - generic [ref=e392]: 61%
+            - generic [ref=e396]:
+              - generic [ref=e397]: Interview readiness
+              - generic [ref=e398]: 48%
+          - paragraph [ref=e401]: After attempts you open Skill Report for category scores and evaluator notes, then jump to Roadmap.
+        - list [ref=e402]:
+          - listitem [ref=e403]:
+            - generic [ref=e404]:
+              - paragraph [ref=e405]: Step 01
+              - generic [ref=e406]:
+                - heading "Pick a programme" [level=3] [ref=e407]
+                - paragraph [ref=e408]: Open Assessment hub and choose Software Testing, Web, Python or AI — each has its own category set.
+          - listitem [ref=e409]:
+            - generic [ref=e410]:
+              - paragraph [ref=e411]: Step 02
+              - generic [ref=e412]:
+                - heading "Attempt categories" [level=3] [ref=e413]
+                - paragraph [ref=e414]: Take timed quizzes per skill category. You get up to three attempts per category per day.
+          - listitem [ref=e415]:
+            - generic [ref=e416]:
+              - paragraph [ref=e417]: Step 03
+              - generic [ref=e418]:
+                - heading "Read the skill report" [level=3] [ref=e419]
+                - paragraph [ref=e420]: Scores, strengths, gaps and evaluator notes land on your Skill Report after each attempt.
+          - listitem [ref=e421]:
+            - generic [ref=e422]:
+              - paragraph [ref=e423]: Step 04
+              - generic [ref=e424]:
+                - heading "Unlock the roadmap" [level=3] [ref=e425]
+                - paragraph [ref=e426]: Weak areas reorder your study path so the next modules close the biggest gaps first.
+          - listitem [ref=e427]:
+            - generic [ref=e428]:
+              - paragraph [ref=e429]: Step 05
+              - generic [ref=e430]:
+                - heading "Feed resume & level" [level=3] [ref=e431]
+                - paragraph [ref=e432]: Assessment outcomes update learner level signals used across dashboard, resume and placements.
+    - generic [ref=e435]:
+      - generic [ref=e436]:
+        - paragraph [ref=e437]: Learning path
+        - heading "How a student moves through the LMS" [level=2] [ref=e438]
+      - list [ref=e439]:
+        - listitem [ref=e440]:
+          - generic [ref=e441]:
+            - paragraph [ref=e442]: "01"
+            - generic [ref=e443]:
+              - heading "Dashboard" [level=3] [ref=e444]
+              - paragraph [ref=e445]: See progress across programmes, continue the next lesson, and jump to labs or placements.
+        - listitem [ref=e446]:
+          - generic [ref=e447]:
+            - paragraph [ref=e448]: "02"
+            - generic [ref=e449]:
+              - heading "Profile" [level=3] [ref=e450]
+              - paragraph [ref=e451]: Set education, experience, target package, primary programme and skills inventory.
+        - listitem [ref=e452]:
+          - generic [ref=e453]:
+            - paragraph [ref=e454]: "03"
+            - generic [ref=e455]:
+              - heading "Assessment hub" [level=3] [ref=e456]
+              - paragraph [ref=e457]: Pick a track, attempt categories, view skill reports with scores and evaluator notes.
+        - listitem [ref=e458]:
+          - generic [ref=e459]:
+            - paragraph [ref=e460]: "04"
+            - generic [ref=e461]:
+              - heading "Roadmap" [level=3] [ref=e462]
+              - paragraph [ref=e463]: Open the sequenced study path generated from your latest assessment.
+        - listitem [ref=e464]:
+          - generic [ref=e465]:
+            - paragraph [ref=e466]: "05"
+            - generic [ref=e467]:
+              - heading "Course catalogue" [level=3] [ref=e468]
+              - paragraph [ref=e469]: Browse modules per programme, resume lessons, complete quizzes and assignments.
+        - listitem [ref=e470]:
+          - generic [ref=e471]:
+            - paragraph [ref=e472]: "06"
+            - generic [ref=e473]:
+              - heading "Labs hub" [level=3] [ref=e474]
+              - paragraph [ref=e475]: Clear lab challenges, earn XP and stars, keep a daily streak.
+        - listitem [ref=e476]:
+          - generic [ref=e477]:
+            - paragraph [ref=e478]: "07"
+            - generic [ref=e479]:
+              - heading "Certificates" [level=3] [ref=e480]
+              - paragraph [ref=e481]: Claim module and track PDFs as you finish published requirements.
+        - listitem [ref=e482]:
+          - generic [ref=e483]:
+            - paragraph [ref=e484]: "08"
+            - generic [ref=e485]:
+              - heading "Career desk" [level=3] [ref=e486]
+              - paragraph [ref=e487]: Build resume, browse jobs, track applications and request offer letters.
+      - generic [ref=e489]:
+        - heading "Inside every lesson" [level=3] [ref=e490]
+        - paragraph [ref=e491]: Faculty publish rich lessons — not slide dumps. Each module can mix the activity types below.
+      - generic [ref=e493]:
+        - generic [ref=e494]:
+          - paragraph [ref=e495]: "01"
+          - heading "Lesson notes" [level=4] [ref=e496]
+          - paragraph [ref=e497]: Structured reading published by faculty for each topic.
+        - generic [ref=e498]:
+          - paragraph [ref=e499]: "02"
+          - heading "Multi-part content" [level=4] [ref=e500]
+          - paragraph [ref=e501]: Long lessons split into parts so you can resume cleanly.
+        - generic [ref=e502]:
+          - paragraph [ref=e503]: "03"
+          - heading "Inline quizzes" [level=4] [ref=e504]
+          - paragraph [ref=e505]: Check understanding before you move to the next section.
+        - generic [ref=e506]:
+          - paragraph [ref=e507]: "04"
+          - heading "Assignments" [level=4] [ref=e508]
+          - paragraph [ref=e509]: Submit work that faculty can review from the admin campus.
+        - generic [ref=e510]:
+          - paragraph [ref=e511]: "05"
+          - heading "Flashcards" [level=4] [ref=e512]
+          - paragraph [ref=e513]: Flip cards for rapid recall of definitions and patterns.
+        - generic [ref=e514]:
+          - paragraph [ref=e515]: "06"
+          - heading "Writing labs" [level=4] [ref=e516]
+          - paragraph [ref=e517]: Practice written answers — especially useful for tester bug reports.
+    - generic [ref=e519]:
+      - generic [ref=e520]:
+        - paragraph [ref=e521]: Practice labs
+        - heading "Browser labs with XP, stars and streaks" [level=2] [ref=e522]
+        - paragraph [ref=e523]: Python labs run in the browser today — annotated code, word banks, fail coaching and level progress. Clear labs to earn XP and stars; keep a daily streak from your dashboard. Web, Testing and AI lab tracks open as faculty publish them.
+        - list [ref=e524]:
+          - listitem [ref=e525]: · Linked from related course modules
+          - listitem [ref=e526]: · Progress synced to your student profile
+          - listitem [ref=e527]: · Visible on the main dashboard next to lesson progress
+          - listitem [ref=e528]: · Entry from Labs hub or dashboard shortcuts
+        - link "Open a lab account" [ref=e529] [cursor=pointer]:
+          - /url: /signup
+      - generic [ref=e533]:
+        - paragraph [ref=e539]: Labs snapshot
+        - generic [ref=e540]:
+          - generic [ref=e541]:
+            - term [ref=e542]: Track live now
+            - definition [ref=e543]: Python practice labs
+          - generic [ref=e544]:
+            - term [ref=e545]: Progress model
+            - definition [ref=e546]: XP · stars · level · streak
+          - generic [ref=e547]:
+            - term [ref=e548]: Entry points
+            - definition [ref=e549]: Labs hub + dashboard shortcuts
+          - generic [ref=e550]:
+            - term [ref=e551]: Coaching
+            - definition [ref=e552]: Fail hints + word banks
+          - generic [ref=e553]:
+            - term [ref=e554]: Coming next
+            - definition [ref=e555]: Web, Testing & AI lab tracks
+        - paragraph [ref=e564]: Weekly XP rhythm
+    - generic [ref=e566]:
+      - generic [ref=e567]:
+        - paragraph [ref=e568]: Career desk
+        - heading "Placements, resume, certificates and offer letters" [level=2] [ref=e569]
+        - paragraph [ref=e570]: Hiring support is built for all four programmes — not a single job family. Faculty stage roles; students apply, track status and export credentials from the same campus.
+      - generic [ref=e572]:
+        - generic [ref=e573]:
+          - paragraph [ref=e574]: "01"
+          - heading "Job board" [level=3] [ref=e575]
+          - paragraph [ref=e576]: Open roles and walk-ins curated for Testing, Web, Python and AI students.
+        - generic [ref=e577]:
+          - paragraph [ref=e578]: "02"
+          - heading "Applications" [level=3] [ref=e579]
+          - paragraph [ref=e580]: Mark Applied or Interested, attach notes, and revisit closed roles.
+        - generic [ref=e581]:
+          - paragraph [ref=e582]: "03"
+          - heading "Resume PDF" [level=3] [ref=e583]
+          - paragraph [ref=e584]: Generate a placement-ready resume aligned to your selected programme.
+        - generic [ref=e585]:
+          - paragraph [ref=e586]: "04"
+          - heading "Certificates vault" [level=3] [ref=e587]
+          - paragraph [ref=e588]: Download every issued module and track certificate anytime.
+        - generic [ref=e589]:
+          - paragraph [ref=e590]: "05"
+          - heading "Offer letters" [level=3] [ref=e591]
+          - paragraph [ref=e592]: Submit college and start date; receive a verified CCI internship letter.
+        - generic [ref=e593]:
+          - paragraph [ref=e594]: "06"
+          - heading "Mailbox alerts" [level=3] [ref=e595]
+          - paragraph [ref=e596]: When faculty share a new role by email, it also lands in your campus workflow.
+      - generic [ref=e599]:
+        - generic [ref=e600]:
+          - heading "Ready for the placement desk?" [level=3] [ref=e601]
+          - paragraph [ref=e602]: Create a student account, finish your profile and assessment, then browse live roles and request an internship offer letter when your programme work is ready.
+        - link "Enrol for placements" [ref=e603] [cursor=pointer]:
+          - /url: /signup
+    - generic [ref=e607]:
+      - generic [ref=e608]:
+        - paragraph [ref=e609]: Faculty & operations
+        - heading "Admin dashboard that runs the campus" [level=2] [ref=e610]
+        - paragraph [ref=e611]: Faculty sign in to the same product students use. Operations cover learners, curriculum, assessments, placements, certificates and outbound mail — without a separate tool stack.
+      - generic [ref=e613]:
+        - generic [ref=e614]:
+          - heading "Students" [level=3] [ref=e620]
+          - paragraph [ref=e621]: Manage enrolled learners, tracks and batch credentials.
+        - generic [ref=e622]:
+          - heading "Curriculum CMS" [level=3] [ref=e625]
+          - paragraph [ref=e626]: Publish modules, lessons, quizzes and assignments per programme.
+        - generic [ref=e627]:
+          - heading "Assessments" [level=3] [ref=e632]
+          - paragraph [ref=e633]: Configure category tests and review student skill reports.
+        - generic [ref=e634]:
+          - heading "Placements ops" [level=3] [ref=e638]
+          - paragraph [ref=e639]: Scout roles, stage jobs, and push openings to students.
+        - generic [ref=e640]:
+          - heading "Certificates" [level=3] [ref=e644]
+          - paragraph [ref=e645]: Issue and revoke module or track certificates.
+        - generic [ref=e646]:
+          - heading "Mailbox" [level=3] [ref=e650]
+          - paragraph [ref=e651]: Reach students and HR from support, info or placements addresses.
+        - generic [ref=e652]:
+          - heading "Campus overview" [level=3] [ref=e658]
+          - paragraph [ref=e659]: Monitor activity across programmes from the admin dashboard home.
+        - generic [ref=e660]:
+          - heading "Access control" [level=3] [ref=e664]
+          - paragraph [ref=e665]: Faculty routes stay behind admin roles; students never see ops tools.
+    - generic [ref=e667]:
+      - generic [ref=e668]:
+        - paragraph [ref=e669]: Roadmap engine
+        - heading "Study order that follows your gaps" [level=2] [ref=e670]
+        - paragraph [ref=e671]: After assessment, the roadmap sequences modules so you fix weak categories first. Open it anytime from the sidebar — it stays tied to your latest skill report.
+        - list [ref=e672]:
+          - listitem [ref=e673]: Weak categories rise to the top
+          - listitem [ref=e675]: Strong areas stay available but later
+          - listitem [ref=e677]: Jump into the matching lesson in one click
+      - generic [ref=e679]:
+        - paragraph [ref=e680]: Next on campus
+        - heading "Already routed, lighting up soon" [level=2] [ref=e681]
+        - generic [ref=e682]:
+          - generic [ref=e687]:
+            - paragraph [ref=e688]: AI Mentor
+            - paragraph [ref=e689]: Guided help inside the same campus login.
+          - generic [ref=e693]:
+            - paragraph [ref=e694]: Interview Prep
+            - paragraph [ref=e695]: Practice for Testing, Web, Python and AI roles.
+          - generic [ref=e702]:
+            - paragraph [ref=e703]: Community Hub
+            - paragraph [ref=e704]: Peer space staged next to learn and placements.
+    - generic [ref=e706]:
+      - generic [ref=e707]:
+        - paragraph [ref=e708]: Get started
+        - heading "Four steps after you enrol" [level=2] [ref=e709]
+      - list [ref=e710]:
+        - listitem [ref=e711]:
+          - paragraph [ref=e712]: "01"
+          - heading "Create account" [level=3] [ref=e713]
+          - paragraph [ref=e714]: Sign up with email or join with faculty-issued batch credentials.
+        - listitem [ref=e715]:
+          - paragraph [ref=e716]: "02"
+          - heading "Complete profile" [level=3] [ref=e717]
+          - paragraph [ref=e718]: Add education, experience, goals and choose a primary programme.
+        - listitem [ref=e719]:
+          - paragraph [ref=e720]: "03"
+          - heading "Assess & study" [level=3] [ref=e721]
+          - paragraph [ref=e722]: Take the skill test, follow the roadmap, finish lessons and labs.
+        - listitem [ref=e723]:
+          - paragraph [ref=e724]: "04"
+          - heading "Certify & apply" [level=3] [ref=e725]
+          - paragraph [ref=e726]: Download certificates, build your resume, use the placement desk.
+    - generic [ref=e728]:
+      - generic [ref=e729]:
+        - paragraph [ref=e730]: FAQ
+        - heading "Common questions" [level=2] [ref=e731]
+      - generic [ref=e732]:
+        - generic [ref=e733]:
+          - button "Do I need a separate login for each programme? +" [ref=e734] [cursor=pointer]:
+            - generic [ref=e735]: Do I need a separate login for each programme?
+            - generic [ref=e736]: +
+          - paragraph [ref=e739]: No. One CCI Academy account opens all four programmes. Your profile sets a primary track; you can still switch focus anytime.
+        - generic [ref=e740]:
+          - button "What happens after I sign up? +" [ref=e741] [cursor=pointer]:
+            - generic [ref=e742]: What happens after I sign up?
+            - generic [ref=e743]: +
+          - paragraph [ref=e744]: Complete your learner profile, pick a programme, take the skill assessment, then follow the roadmap through courses and labs.
+        - generic [ref=e745]:
+          - button "Are labs available for every track? +" [ref=e746] [cursor=pointer]:
+            - generic [ref=e747]: Are labs available for every track?
+            - generic [ref=e748]: +
+          - paragraph [ref=e749]: Python practice labs are live in the browser today. Web, Testing and AI labs are published as faculty open those curricula.
+        - generic [ref=e750]:
+          - button "Who issues certificates and offer letters? +" [ref=e751] [cursor=pointer]:
+            - generic [ref=e752]: Who issues certificates and offer letters?
+            - generic [ref=e753]: +
+          - paragraph [ref=e754]: Certificates generate when you finish module or track requirements. Internship offer letters are verified and emailed by faculty.
+        - generic [ref=e755]:
+          - button "Can faculty and students share the same product? +" [ref=e756] [cursor=pointer]:
+            - generic [ref=e757]: Can faculty and students share the same product?
+            - generic [ref=e758]: +
+          - paragraph [ref=e759]: Yes. Students use dashboard, learn, labs and placements. Faculty sign in to the admin campus for CMS, assessments, jobs and mail.
+        - generic [ref=e760]:
+          - button "What is coming next on campus? +" [ref=e761] [cursor=pointer]:
+            - generic [ref=e762]: What is coming next on campus?
+            - generic [ref=e763]: +
+          - paragraph [ref=e764]: AI Mentor, Interview Prep and Community Hub are already routed in the product and will light up as those experiences ship.
+    - generic [ref=e767]:
+      - generic [ref=e768]:
+        - paragraph [ref=e769]: Contact
+        - heading "Write to the institute" [level=2] [ref=e770]
+        - paragraph [ref=e771]: Use the right mailbox for admissions, student support or employer outreach.
+      - generic [ref=e772]:
+        - link [ref=e774] [cursor=pointer]:
+          - /url: mailto:info@cci.in.net
+          - paragraph [ref=e775]: Admissions & general
+          - paragraph [ref=e776]: info@cci.in.net
+        - link [ref=e778] [cursor=pointer]:
+          - /url: mailto:support@cci.in.net
+          - paragraph [ref=e779]: Student support
+          - paragraph [ref=e780]: support@cci.in.net
+        - link [ref=e782] [cursor=pointer]:
+          - /url: mailto:placements@cci.in.net
+          - paragraph [ref=e783]: Placements & employers
+          - paragraph [ref=e784]: placements@cci.in.net
+      - generic [ref=e785]:
+        - link "Create student account" [ref=e786] [cursor=pointer]:
+          - /url: /signup
+        - link "Sign in to campus" [ref=e789] [cursor=pointer]:
+          - /url: /login
+  - contentinfo [ref=e790]:
+    - generic [ref=e791]:
+      - generic [ref=e792]:
+        - link "CCI Academy — Career Catalyst Institute" [ref=e793] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e794]:
+            - generic [ref=e795]: CCI Academy
+            - generic [ref=e796]: Career Catalyst Institute
+        - paragraph [ref=e797]: Career Catalyst Institute — the campus LMS for Software Testing, Web Development, Python and AI.
+      - generic [ref=e798]:
+        - paragraph [ref=e799]: Courses
+        - list [ref=e800]:
+          - listitem [ref=e801]:
+            - link "Home" [ref=e802] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e803]:
+            - link "Software Testing" [ref=e804] [cursor=pointer]:
+              - /url: /software-testing-course
+          - listitem [ref=e805]:
+            - link "Web Development" [ref=e806] [cursor=pointer]:
+              - /url: /web-development-course
+          - listitem [ref=e807]:
+            - link "Python" [ref=e808] [cursor=pointer]:
+              - /url: /python-course
+          - listitem [ref=e809]:
+            - link "AI" [ref=e810] [cursor=pointer]:
+              - /url: /ai-course
+      - generic [ref=e811]:
+        - paragraph [ref=e812]: Campus
+        - list [ref=e813]:
+          - listitem [ref=e814]:
+            - link "Programmes" [ref=e815] [cursor=pointer]:
+              - /url: /#programmes
+          - listitem [ref=e816]:
+            - link "Campus map" [ref=e817] [cursor=pointer]:
+              - /url: /#campus
+          - listitem [ref=e818]:
+            - link "Assessment" [ref=e819] [cursor=pointer]:
+              - /url: /#assessment
+          - listitem [ref=e820]:
+            - link "Learning" [ref=e821] [cursor=pointer]:
+              - /url: /#learn
+          - listitem [ref=e822]:
+            - link "Labs" [ref=e823] [cursor=pointer]:
+              - /url: /#labs
+          - listitem [ref=e824]:
+            - link "Career" [ref=e825] [cursor=pointer]:
+              - /url: /#career
+          - listitem [ref=e826]:
+            - link "Faculty" [ref=e827] [cursor=pointer]:
+              - /url: /#faculty
+          - listitem [ref=e828]:
+            - link "Contact" [ref=e829] [cursor=pointer]:
+              - /url: /#contact
+      - generic [ref=e830]:
+        - paragraph [ref=e831]: Accounts
+        - list [ref=e832]:
+          - listitem [ref=e833]:
+            - link "Student / faculty sign in" [ref=e834] [cursor=pointer]:
+              - /url: /login
+          - listitem [ref=e835]:
+            - link "Create student account" [ref=e836] [cursor=pointer]:
+              - /url: /signup
+          - listitem [ref=e837]:
+            - link "Reset password" [ref=e838] [cursor=pointer]:
+              - /url: /forgot-password
+    - paragraph [ref=e839]: © 2026 Career Catalyst Institute · www.cci.in.net · Dashboard · Courses · Labs · Certificates · Placements

@@ -1,0 +1,53 @@
+- generic [ref=f3e2]:
+  - complementary [ref=f3e3]:
+    - generic [ref=f3e5]:
+      - link "CCI Academy — Career Catalyst Institute" [ref=f3e6] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f3e7]:
+          - generic [ref=f3e8]: CCI Academy
+          - generic [ref=f3e9]: Career Catalyst Institute
+      - generic [ref=f3e10]:
+        - paragraph [ref=f3e11]: CCI Academy
+        - heading "Welcome back to campus" [level=2] [ref=f3e13]
+        - paragraph [ref=f3e14]: Pick up lessons, labs, and placements where you left off.
+        - list [ref=f3e15]:
+          - listitem [ref=f3e16]: Testing, Web, Python & AI programmes
+          - listitem [ref=f3e20]: Lessons, labs, quizzes & certificates
+          - listitem [ref=f3e24]: Placements and internship letters
+      - paragraph [ref=f3e29]: Career Catalyst Institute · www.cci.in.net
+  - generic [ref=f3e30]:
+    - banner [ref=f3e31]:
+      - generic [ref=f3e32]:
+        - button "Switch to dark theme" [ref=f3e33] [cursor=pointer]
+        - link "Home" [ref=f3e36] [cursor=pointer]:
+          - /url: /
+    - main [ref=f3e40]:
+      - generic [ref=f3e41]:
+        - generic [ref=f3e47]:
+          - heading "Sign in" [level=1] [ref=f3e48]
+          - paragraph [ref=f3e49]: Use your CCI User ID or email.
+        - tablist [ref=f3e51]:
+          - tab "Password" [selected] [ref=f3e52] [cursor=pointer]
+          - tab "Email code" [ref=f3e53] [cursor=pointer]
+        - generic [ref=f3e55]:
+          - generic [ref=f3e56]:
+            - generic [ref=f3e57]: User ID or email*
+            - textbox "User ID or email*" [ref=f3e60]:
+              - /placeholder: username or you@email.com
+          - generic [ref=f3e61]:
+            - generic [ref=f3e62]:
+              - generic [ref=f3e63]: Password*
+              - link "Forgot?" [ref=f3e64] [cursor=pointer]:
+                - /url: /forgot-password
+            - generic [ref=f3e65]:
+              - textbox "Password*" [ref=f3e66]:
+                - /placeholder: Your password
+              - button "Show password" [ref=f3e67] [cursor=pointer]
+          - generic [ref=f3e71] [cursor=pointer]:
+            - checkbox "Keep me signed in" [ref=f3e72]
+            - text: Keep me signed in
+          - button "Sign in" [ref=f3e73] [cursor=pointer]
+        - generic [ref=f3e76]:
+          - text: New here?
+          - link "Create an account" [ref=f3e77] [cursor=pointer]:
+            - /url: /signup

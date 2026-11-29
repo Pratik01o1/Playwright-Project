@@ -1,0 +1,118 @@
+- generic [ref=e48]:
+  - article [ref=e50]:
+    - link [ref=e52] [cursor=pointer]:
+      - /url: /
+      - img "logo" [ref=e53]
+  - navigation "breadcrumb" [ref=e56]:
+    - list [ref=e57]:
+      - listitem [ref=e58]:
+        - link "Login" [ref=e59] [cursor=pointer]:
+          - /url: /user-signin
+  - generic [ref=e60]:
+    - tablist "Vertical tabs example" [ref=e64]:
+      - tab "Shopper Login" [selected] [ref=e65] [cursor=pointer]
+      - tab "Merchant Login" [ref=e66] [cursor=pointer]
+      - tab "Admin Login" [ref=e67] [cursor=pointer]
+    - tabpanel "Shopper Login" [ref=e69]:
+      - article [ref=e73]:
+        - generic [ref=e74]:
+          - heading [level=5] [ref=e75]:
+            - strong [ref=e76]: Shopper Login
+          - generic [ref=e77]:
+            - generic: Email
+            - generic [ref=e78]:
+              - textbox "Email" [active] [ref=e79]
+              - group [aria-hidden]
+          - generic [ref=e80]:
+            - generic: Password
+            - generic [ref=e81]:
+              - textbox "Password" [ref=e82]
+              - button "toggle password visibility" [ref=e84] [cursor=pointer]
+              - group [aria-hidden]
+          - button "Login" [ref=e88] [cursor=pointer]
+          - separator [ref=e90]:
+            - generic [ref=e91]: New to ShoppersStack ?
+          - button "Create Account" [ref=e92] [cursor=pointer]
+          - generic [ref=e94]: Forgot Password?
+  - article [ref=e97]:
+    - generic [ref=e98]:
+      - generic [ref=e99]:
+        - generic [ref=e100]:
+          - heading "about" [level=1] [ref=e101]
+          - link "contact us" [ref=e102] [cursor=pointer]:
+            - /url: /
+          - link "about us" [ref=e103] [cursor=pointer]:
+            - /url: /
+          - link "careers" [ref=e104] [cursor=pointer]:
+            - /url: /
+          - link "ShoppersStack stories" [ref=e105] [cursor=pointer]:
+            - /url: /
+          - link "press" [ref=e106] [cursor=pointer]:
+            - /url: /
+          - link "ShoppersStack wholesale" [ref=e107] [cursor=pointer]:
+            - /url: /
+          - link "corporate information" [ref=e108] [cursor=pointer]:
+            - /url: /
+        - generic [ref=e109]:
+          - heading "help" [level=1] [ref=e110]
+          - link "payments" [ref=e111] [cursor=pointer]:
+            - /url: /
+          - link "shipping" [ref=e112] [cursor=pointer]:
+            - /url: /
+          - link "cancellation & returns" [ref=e113] [cursor=pointer]:
+            - /url: /
+          - link "FAQ" [ref=e114] [cursor=pointer]:
+            - /url: /
+          - link "report infringement" [ref=e115] [cursor=pointer]:
+            - /url: /
+          - link "Swagger documentation" [ref=e116] [cursor=pointer]:
+            - /url: https://www.shoppersstack.com/shopping/swagger-ui.html#
+          - link "Requirement documentation" [ref=e117] [cursor=pointer]:
+            - /url: /requirement-document
+        - generic [ref=e118]:
+          - heading "policy" [level=1] [ref=e119]
+          - link "return policy" [ref=e120] [cursor=pointer]:
+            - /url: /
+          - link "terms of use" [ref=e121] [cursor=pointer]:
+            - /url: /
+          - link "security" [ref=e122] [cursor=pointer]:
+            - /url: /
+          - link "privacy" [ref=e123] [cursor=pointer]:
+            - /url: /
+          - link "sitemap" [ref=e124] [cursor=pointer]:
+            - /url: /
+          - link "EPR compliance" [ref=e125] [cursor=pointer]:
+            - /url: /
+        - generic [ref=e126]:
+          - heading "social" [level=1] [ref=e127]
+          - link "facebook" [ref=e128] [cursor=pointer]:
+            - /url: /
+          - link "twitter" [ref=e129] [cursor=pointer]:
+            - /url: /
+          - link "youTube" [ref=e130] [cursor=pointer]:
+            - /url: /
+      - generic [ref=e131]:
+        - generic [ref=e132]:
+          - heading "mail us:" [level=1] [ref=e133]
+          - generic [ref=e134]: shoppersstack@yahoo.in
+        - generic [ref=e135]:
+          - heading "registered office address:" [level=1] [ref=e136]
+          - generic [ref=e137]: ShoppersStack private limited, gopalan coworks, kathreguppe, banashankari 3rd stage, bangalore, 560029, karnataka, india
+    - generic [ref=e138]:
+      - generic [ref=e139]:
+        - paragraph [ref=e144]:
+          - link "Create Admin Account" [ref=e145] [cursor=pointer]:
+            - /url: /admin-signup
+        - link "Advertise" [ref=e149] [cursor=pointer]:
+          - /url: /advertisement
+        - link "Voucher" [ref=e153] [cursor=pointer]:
+          - /url: https://voucher.shoppersstack.com
+        - link "Help Center" [ref=e157] [cursor=pointer]:
+          - /url: /help
+        - link "Create Shopper/ Merchant" [ref=e162] [cursor=pointer]:
+          - /url: /urlhelper
+      - generic [ref=e163]:
+        - link [ref=e164] [cursor=pointer]:
+          - /url: /
+          - img "logo" [ref=e165]
+        - generic [ref=e166]: © 2007-2022 ShoppersStack.com

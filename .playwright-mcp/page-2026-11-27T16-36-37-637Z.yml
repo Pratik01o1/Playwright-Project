@@ -1,0 +1,41 @@
+- generic [ref=f3e2]:
+  - complementary [ref=f3e3]:
+    - generic [ref=f3e5]:
+      - link "CCI Academy — Career Catalyst Institute" [ref=f3e6] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f3e7]:
+          - generic [ref=f3e8]: CCI Academy
+          - generic [ref=f3e9]: Career Catalyst Institute
+      - generic [ref=f3e10]:
+        - paragraph [ref=f3e11]: CCI Academy
+        - heading "Welcome back to campus" [level=2] [ref=f3e13]
+        - paragraph [ref=f3e14]: Pick up lessons, labs, and placements where you left off.
+        - list [ref=f3e15]:
+          - listitem [ref=f3e16]: Testing, Web, Python & AI programmes
+          - listitem [ref=f3e20]: Lessons, labs, quizzes & certificates
+          - listitem [ref=f3e24]: Placements and internship letters
+      - paragraph [ref=f3e29]: Career Catalyst Institute · www.cci.in.net
+  - generic [ref=f3e30]:
+    - banner [ref=f3e31]:
+      - generic [ref=f3e32]:
+        - button "Switch to dark theme" [ref=f3e33] [cursor=pointer]
+        - link "Home" [ref=f3e36] [cursor=pointer]:
+          - /url: /
+    - main [ref=f3e40]:
+      - generic [ref=f3e41]:
+        - generic [ref=f3e47]:
+          - heading "Sign in" [level=1] [ref=f3e48]
+          - paragraph [ref=f3e49]: Use your CCI User ID or email.
+        - tablist [ref=f3e51]:
+          - tab "Password" [ref=f3e52] [cursor=pointer]
+          - tab "Email code" [active] [selected] [ref=f3e53] [cursor=pointer]
+        - generic [ref=f3e55]:
+          - generic [ref=f3e56]:
+            - generic [ref=f3e57]: Email or User ID*
+            - textbox "Email or User ID*" [ref=f3e78]:
+              - /placeholder: Registered email or username
+          - button "Send code" [ref=f3e79] [cursor=pointer]
+        - generic [ref=f3e76]:
+          - text: New here?
+          - link "Create an account" [ref=f3e77] [cursor=pointer]:
+            - /url: /signup

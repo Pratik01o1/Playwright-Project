@@ -1,0 +1,319 @@
+- generic [ref=f2e2]:
+  - article [ref=f2e28]:
+    - link [ref=f2e30] [cursor=pointer]:
+      - /url: /
+      - img "logo" [ref=f2e31]
+    - button "Login" [ref=f2e33] [cursor=pointer]
+  - navigation [ref=f2e36]:
+    - list [ref=f2e37]:
+      - listitem [ref=f2e38]:
+        - link "Men" [ref=f2e39] [cursor=pointer]:
+          - /url: /men
+      - listitem [ref=f2e40]:
+        - link "Women" [ref=f2e41] [cursor=pointer]:
+          - /url: /women
+      - listitem [ref=f2e42]:
+        - link "Kids" [ref=f2e43] [cursor=pointer]:
+          - /url: /kids
+      - listitem [ref=f2e44]:
+        - link "Electronic" [ref=f2e45] [cursor=pointer]:
+          - /url: /electronics
+      - listitem [ref=f2e46]:
+        - link "Beauty" [ref=f2e47] [cursor=pointer]:
+          - /url: /beauty_products
+  - navigation "breadcrumb" [ref=f2e49]:
+    - list [ref=f2e50]:
+      - listitem [ref=f2e51]:
+        - link "Product Description" [ref=f2e2159] [cursor=pointer]:
+          - /url: /products_page/71
+  - article [ref=f2e2161]:
+    - generic [ref=f2e2162]:
+      - generic [ref=f2e2165]:
+        - list [ref=f2e2166]:
+          - button "slide item 1" [ref=f2e2167] [cursor=pointer]
+          - button "slide item 2" [ref=f2e2168] [cursor=pointer]
+          - button "slide item 3" [ref=f2e2169] [cursor=pointer]
+          - button "slide item 4" [ref=f2e2170] [cursor=pointer]
+        - list [ref=f2e2172]:
+          - listitem [ref=f2e2173]:
+            - generic [ref=f2e2176]:
+              - img "maybelline lipstick"
+          - listitem [ref=f2e2177]:
+            - generic [ref=f2e2180]:
+              - img "maybelline lipstick"
+          - listitem [ref=f2e2181]:
+            - generic [ref=f2e2184]:
+              - img "maybelline lipstick"
+          - listitem [ref=f2e2185]:
+            - generic [ref=f2e2188]:
+              - img "maybelline lipstick"
+          - listitem [ref=f2e2189]:
+            - generic [ref=f2e2192]:
+              - img "maybelline lipstick"
+          - listitem [ref=f2e2193]:
+            - generic [ref=f2e2196]:
+              - img "maybelline lipstick"
+      - generic [ref=f2e2197]:
+        - heading "maybelline" [level=2] [ref=f2e2199]
+        - heading "maybelline lipstick" [level=4] [ref=f2e2201]
+        - generic "2.9 Stars" [ref=f2e2203]
+        - generic [ref=f2e2219]:
+          - heading [level=6] [ref=f2e2220]:
+            - text: "Description:"
+            - button "Compare" [ref=f2e2221] [cursor=pointer]
+          - paragraph [ref=f2e2224]: Brand Maybelline Colour 695 Divine Wine Skin Type All Item Form Stick Finish Type Matte Product Benefits Hydrating, Smoothening, Nourishing, Moisturizing
+        - paragraph [ref=f2e2227]:
+          - generic [ref=f2e2228]: ₹249
+          - generic [ref=f2e2229]: ₹270
+          - generic [ref=f2e2230]: 8% off
+        - generic [ref=f2e2231]:
+          - button "buy now" [ref=f2e2232] [cursor=pointer]
+          - button "add to cart" [ref=f2e2236] [cursor=pointer]
+          - generic [ref=f2e2241]:
+            - generic [ref=f2e2242]:
+              - generic: Check Delivery
+              - generic [ref=f2e2243]:
+                - textbox "Check Delivery" [ref=f2e2244]
+                - group [aria-hidden]:
+                  - generic: Check Delivery
+            - button "Check" [disabled]
+            - button "find my pincode" [ref=f2e2245] [cursor=pointer]
+    - generic [ref=f2e2248]:
+      - heading "Reviews" [level=3] [ref=f2e2249]
+      - generic [ref=f2e2250]:
+        - generic [ref=f2e2251]:
+          - generic [ref=f2e2252]:
+            - generic "recipe" [ref=f2e2254]: C
+            - generic [ref=f2e2255]:
+              - generic [ref=f2e2256]: Chunta K S
+              - generic [ref=f2e2257]: 11/26/2026, 8:25:17 AM
+          - generic [ref=f2e2258]:
+            - generic [ref=f2e2259]:
+              - img "4 Stars"
+            - strong [ref=f2e2261]: Execellent
+          - generic [ref=f2e2262]: good product
+        - generic [ref=f2e2263]:
+          - generic [ref=f2e2264]:
+            - generic "recipe" [ref=f2e2266]: J
+            - generic [ref=f2e2267]:
+              - generic [ref=f2e2268]: Janu jan
+              - generic [ref=f2e2269]: 11/24/2026, 1:38:13 PM
+          - generic [ref=f2e2270]:
+            - generic [ref=f2e2271]:
+              - img "0 Stars"
+            - strong [ref=f2e2273]: good
+          - generic [ref=f2e2274]: abc
+        - generic [ref=f2e2275]:
+          - generic [ref=f2e2276]:
+            - generic "recipe" [ref=f2e2278]: K
+            - generic [ref=f2e2279]:
+              - generic [ref=f2e2280]: Krish Singhh
+              - generic [ref=f2e2281]: 11/24/2026, 1:34:26 PM
+          - generic [ref=f2e2282]:
+            - generic [ref=f2e2283]:
+              - img "5 Stars"
+            - strong [ref=f2e2285]: good
+          - generic [ref=f2e2286]: better
+        - generic [ref=f2e2287]:
+          - generic [ref=f2e2288]:
+            - generic "recipe" [ref=f2e2290]: P
+            - generic [ref=f2e2291]:
+              - generic [ref=f2e2292]: Priya maa
+              - generic [ref=f2e2293]: 9/19/2026, 8:14:12 AM
+          - generic [ref=f2e2294]:
+            - generic [ref=f2e2295]:
+              - img "4 Stars"
+            - strong [ref=f2e2297]: lipstick
+          - generic [ref=f2e2298]: nice
+        - generic [ref=f2e2299]:
+          - generic [ref=f2e2300]:
+            - generic "recipe" [ref=f2e2302]: V
+            - generic [ref=f2e2303]:
+              - generic [ref=f2e2304]: viraj
+              - generic [ref=f2e2305]: 6/19/2026, 12:49:58 PM
+          - generic [ref=f2e2306]:
+            - generic [ref=f2e2307]:
+              - img "1 Star"
+            - strong [ref=f2e2309]: Good Product
+          - generic [ref=f2e2310]: Shade Is Beautiful
+        - generic [ref=f2e2311]:
+          - generic [ref=f2e2312]:
+            - generic "recipe" [ref=f2e2314]: S
+            - generic [ref=f2e2315]:
+              - generic [ref=f2e2316]: shopper onii
+              - generic [ref=f2e2317]: 3/10/2026, 10:42:56 AM
+          - generic [ref=f2e2318]:
+            - generic [ref=f2e2319]:
+              - img "3 Stars"
+            - strong [ref=f2e2321]: medium
+          - generic [ref=f2e2322]: "no"
+        - generic [ref=f2e2323]:
+          - generic [ref=f2e2324]:
+            - generic "recipe" [ref=f2e2326]: "N"
+            - generic [ref=f2e2327]:
+              - generic [ref=f2e2328]: Nagraj Achari
+              - generic [ref=f2e2329]: 3/10/2026, 10:34:54 AM
+          - generic [ref=f2e2330]:
+            - generic [ref=f2e2331]:
+              - img "5 Stars"
+            - strong [ref=f2e2333]: lipstick
+          - generic [ref=f2e2334]: good
+        - generic [ref=f2e2335]:
+          - generic [ref=f2e2336]:
+            - generic "recipe" [ref=f2e2338]: A
+            - generic [ref=f2e2339]:
+              - generic [ref=f2e2340]: Adhi shetty
+              - generic [ref=f2e2341]: 3/10/2026, 10:33:35 AM
+          - generic [ref=f2e2342]:
+            - generic [ref=f2e2343]:
+              - img "4 Stars"
+            - strong [ref=f2e2345]: hh
+          - generic [ref=f2e2346]: super
+        - generic [ref=f2e2347]:
+          - generic [ref=f2e2348]:
+            - generic "recipe" [ref=f2e2350]: "N"
+            - generic [ref=f2e2351]:
+              - generic [ref=f2e2352]: Neeraja G S
+              - generic [ref=f2e2353]: 1/23/2026, 12:54:15 PM
+          - generic [ref=f2e2354]:
+            - generic [ref=f2e2355]:
+              - img "1 Star"
+            - strong [ref=f2e2357]: Good
+          - generic [ref=f2e2358]: lipstick shade is very good and it is waterproof iam very satisfied
+        - generic [ref=f2e2359]:
+          - generic [ref=f2e2360]:
+            - generic "recipe" [ref=f2e2362]: G
+            - generic [ref=f2e2363]:
+              - generic [ref=f2e2364]: GR
+              - generic [ref=f2e2365]: 12/29/2025, 11:55:28 AM
+          - generic [ref=f2e2366]:
+            - generic [ref=f2e2367]:
+              - img "0 Stars"
+            - strong [ref=f2e2369]: string
+          - generic [ref=f2e2370]: super super super next level product
+        - generic [ref=f2e2371]:
+          - generic [ref=f2e2372]:
+            - generic "recipe" [ref=f2e2374]: P
+            - generic [ref=f2e2375]:
+              - generic [ref=f2e2376]: praveen kumar
+              - generic [ref=f2e2377]: 4/9/2025, 5:16:29 PM
+          - generic [ref=f2e2378]:
+            - generic [ref=f2e2379]:
+              - img "4 Stars"
+            - strong [ref=f2e2381]: lipstick
+          - generic [ref=f2e2382]: nice
+        - generic [ref=f2e2383]:
+          - generic [ref=f2e2384]:
+            - generic "recipe" [ref=f2e2386]: P
+            - generic [ref=f2e2387]:
+              - generic [ref=f2e2388]: prakruthi gowda
+              - generic [ref=f2e2389]: 4/8/2025, 5:50:23 AM
+          - generic [ref=f2e2390]:
+            - generic [ref=f2e2391]:
+              - img "5 Stars"
+            - strong [ref=f2e2393]: lipstickkk
+          - generic [ref=f2e2394]: nice
+        - generic [ref=f2e2395]:
+          - generic [ref=f2e2396]:
+            - generic "recipe" [ref=f2e2398]: T
+            - generic [ref=f2e2399]:
+              - generic [ref=f2e2400]: Tanuja V O
+              - generic [ref=f2e2401]: 1/21/2025, 9:49:01 AM
+          - generic [ref=f2e2402]:
+            - generic [ref=f2e2403]:
+              - img "5 Stars"
+            - strong [ref=f2e2405]: LAKME LIPSTICK
+          - generic [ref=f2e2406]: QUALITY SUPER GOOD
+        - generic [ref=f2e2407]:
+          - generic [ref=f2e2408]:
+            - generic "recipe" [ref=f2e2410]: U
+            - generic [ref=f2e2411]:
+              - generic [ref=f2e2412]: Uma Gondabal
+              - generic [ref=f2e2413]: 1/21/2025, 12:57:31 PM
+          - generic [ref=f2e2414]:
+            - generic [ref=f2e2415]:
+              - img "4 Stars"
+            - strong [ref=f2e2417]: good
+          - generic [ref=f2e2418]: good quality
+  - article [ref=f2e2089]:
+    - generic [ref=f2e2090]:
+      - generic [ref=f2e2091]:
+        - generic [ref=f2e2092]:
+          - heading "about" [level=1] [ref=f2e2093]
+          - link "contact us" [ref=f2e2094] [cursor=pointer]:
+            - /url: /
+          - link "about us" [ref=f2e2095] [cursor=pointer]:
+            - /url: /
+          - link "careers" [ref=f2e2096] [cursor=pointer]:
+            - /url: /
+          - link "ShoppersStack stories" [ref=f2e2097] [cursor=pointer]:
+            - /url: /
+          - link "press" [ref=f2e2098] [cursor=pointer]:
+            - /url: /
+          - link "ShoppersStack wholesale" [ref=f2e2099] [cursor=pointer]:
+            - /url: /
+          - link "corporate information" [ref=f2e2100] [cursor=pointer]:
+            - /url: /
+        - generic [ref=f2e2101]:
+          - heading "help" [level=1] [ref=f2e2102]
+          - link "payments" [ref=f2e2103] [cursor=pointer]:
+            - /url: /
+          - link "shipping" [ref=f2e2104] [cursor=pointer]:
+            - /url: /
+          - link "cancellation & returns" [ref=f2e2105] [cursor=pointer]:
+            - /url: /
+          - link "FAQ" [ref=f2e2106] [cursor=pointer]:
+            - /url: /
+          - link "report infringement" [ref=f2e2107] [cursor=pointer]:
+            - /url: /
+          - link "Swagger documentation" [ref=f2e2108] [cursor=pointer]:
+            - /url: https://www.shoppersstack.com/shopping/swagger-ui.html#
+          - link "Requirement documentation" [ref=f2e2109] [cursor=pointer]:
+            - /url: /requirement-document
+        - generic [ref=f2e2110]:
+          - heading "policy" [level=1] [ref=f2e2111]
+          - link "return policy" [ref=f2e2112] [cursor=pointer]:
+            - /url: /
+          - link "terms of use" [ref=f2e2113] [cursor=pointer]:
+            - /url: /
+          - link "security" [ref=f2e2114] [cursor=pointer]:
+            - /url: /
+          - link "privacy" [ref=f2e2115] [cursor=pointer]:
+            - /url: /
+          - link "sitemap" [ref=f2e2116] [cursor=pointer]:
+            - /url: /
+          - link "EPR compliance" [ref=f2e2117] [cursor=pointer]:
+            - /url: /
+        - generic [ref=f2e2118]:
+          - heading "social" [level=1] [ref=f2e2119]
+          - link "facebook" [ref=f2e2120] [cursor=pointer]:
+            - /url: /
+          - link "twitter" [ref=f2e2121] [cursor=pointer]:
+            - /url: /
+          - link "youTube" [ref=f2e2122] [cursor=pointer]:
+            - /url: /
+      - generic [ref=f2e2123]:
+        - generic [ref=f2e2124]:
+          - heading "mail us:" [level=1] [ref=f2e2125]
+          - generic [ref=f2e2126]: shoppersstack@yahoo.in
+        - generic [ref=f2e2127]:
+          - heading "registered office address:" [level=1] [ref=f2e2128]
+          - generic [ref=f2e2129]: ShoppersStack private limited, gopalan coworks, kathreguppe, banashankari 3rd stage, bangalore, 560029, karnataka, india
+    - generic [ref=f2e2130]:
+      - generic [ref=f2e2131]:
+        - paragraph [ref=f2e2136]:
+          - link "Create Admin Account" [ref=f2e2137] [cursor=pointer]:
+            - /url: /admin-signup
+        - link "Advertise" [ref=f2e2141] [cursor=pointer]:
+          - /url: /advertisement
+        - link "Voucher" [ref=f2e2145] [cursor=pointer]:
+          - /url: https://voucher.shoppersstack.com
+        - link "Help Center" [ref=f2e2149] [cursor=pointer]:
+          - /url: /help
+        - link "Create Shopper/ Merchant" [ref=f2e2154] [cursor=pointer]:
+          - /url: /urlhelper
+      - generic [ref=f2e2155]:
+        - link [ref=f2e2156] [cursor=pointer]:
+          - /url: /
+          - img "logo" [ref=f2e2157]
+        - generic [ref=f2e2158]: © 2007-2022 ShoppersStack.com
